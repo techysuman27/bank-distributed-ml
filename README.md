@@ -107,7 +107,7 @@ Explicit schema and `cache()`, a UDF compared with its built-in equivalent, Spar
 | Decision Tree | 0.301 |
 | *Random baseline* | *0.116* |
 
-<img src="docs/images/ml_gains_chart.png" width="48%"> <img src="docs/images/ml_feature_importance.png" width="48%">
+<img src="docs/images/ml_gains_chart.png" width="48%" alt="Cumulative gains chart: top 20% of ranked clients reach 55% of subscribers"> <img src="docs/images/ml_feature_importance.png" width="48%" alt="Feature importance: poutcome, contact and month lead">
 
 - **Business value:** calling the **top 20%** of model-ranked clients reaches **55% of all subscribers** (2.8× better than random).
 - **Leakage lesson:** adding call `duration` "improves" AUC-PR to 0.53, but duration is only known *after* the call, so it's excluded from the deployable model.
@@ -127,7 +127,7 @@ A producer replays the campaign year as a live feed (1 month = 10 s, a file ever
 
 ### Part 5: Data parallelism → [`06_data_parallelism/`](06_data_parallelism)
 
-<img src="docs/images/par_partition_sizes.png" width="100%">
+<img src="docs/images/par_partition_sizes.png" width="100%" alt="Rows per partition under round-robin, hash, range and coalesce partitioning">
 
 - Compared round-robin, hash, range and coalesce partitioning. Hash-by-`job` **removes the shuffle** but leaves 2 of 8 partitions empty.
 - Logistic Regression trained on 1–16 partitions: **same model quality every time, fastest at 2–4 partitions (≈ cores)**, slower beyond that from per-task overhead.
