@@ -1,0 +1,166 @@
+{
+ "source_rows": 4521,
+ "chunks": 31,
+ "interval_s": 5,
+ "month_seconds": 10,
+ "late_rows": 180,
+ "late_10s": 94,
+ "late_40s": 86,
+ "per_chunk": [
+  {
+   "chunk": 0,
+   "rows": 8,
+   "late_rows": 0
+  },
+  {
+   "chunk": 1,
+   "rows": 136,
+   "late_rows": 0
+  },
+  {
+   "chunk": 2,
+   "rows": 193,
+   "late_rows": 0
+  },
+  {
+   "chunk": 3,
+   "rows": 24,
+   "late_rows": 2
+  },
+  {
+   "chunk": 4,
+   "rows": 34,
+   "late_rows": 3
+  },
+  {
+   "chunk": 5,
+   "rows": 16,
+   "late_rows": 0
+  },
+  {
+   "chunk": 6,
+   "rows": 98,
+   "late_rows": 0
+  },
+  {
+   "chunk": 7,
+   "rows": 182,
+   "late_rows": 0
+  },
+  {
+   "chunk": 8,
+   "rows": 822,
+   "late_rows": 2
+  },
+  {
+   "chunk": 9,
+   "rows": 515,
+   "late_rows": 7
+  },
+  {
+   "chunk": 10,
+   "rows": 355,
+   "late_rows": 24
+  },
+  {
+   "chunk": 11,
+   "rows": 208,
+   "late_rows": 18
+  },
+  {
+   "chunk": 12,
+   "rows": 294,
+   "late_rows": 4
+  },
+  {
+   "chunk": 13,
+   "rows": 393,
+   "late_rows": 2
+  },
+  {
+   "chunk": 14,
+   "rows": 304,
+   "late_rows": 5
+  },
+  {
+   "chunk": 15,
+   "rows": 326,
+   "late_rows": 15
+  },
+  {
+   "chunk": 16,
+   "rows": 66,
+   "late_rows": 31
+  },
+  {
+   "chunk": 17,
+   "rows": 33,
+   "late_rows": 16
+  },
+  {
+   "chunk": 18,
+   "rows": 36,
+   "late_rows": 5
+  },
+  {
+   "chunk": 19,
+   "rows": 45,
+   "late_rows": 1
+  },
+  {
+   "chunk": 20,
+   "rows": 33,
+   "late_rows": 5
+  },
+  {
+   "chunk": 21,
+   "rows": 349,
+   "late_rows": 8
+  },
+  {
+   "chunk": 22,
+   "rows": 13,
+   "late_rows": 3
+  },
+  {
+   "chunk": 23,
+   "rows": 23,
+   "late_rows": 14
+  },
+  {
+   "chunk": 24,
+   "rows": 0,
+   "late_rows": 0
+  },
+  {
+   "chunk": 25,
+   "rows": 0,
+   "late_rows": 0
+  },
+  {
+   "chunk": 26,
+   "rows": 1,
+   "late_rows": 1
+  },
+  {
+   "chunk": 27,
+   "rows": 2,
+   "late_rows": 2
+  },
+  {
+   "chunk": 28,
+   "rows": 0,
+   "late_rows": 0
+  },
+  {
+   "chunk": 29,
+   "rows": 11,
+   "late_rows": 11
+  },
+  {
+   "chunk": 30,
+   "rows": 1,
+   "late_rows": 1
+  }
+ ]
+}

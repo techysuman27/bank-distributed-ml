@@ -1,0 +1,9 @@
+education	housing_loan	clients
+primary	no	295
+primary	yes	383
+secondary	no	876
+secondary	yes	1430
+tertiary	no	687
+tertiary	yes	663
+unknown	no	104
+unknown	yes	83

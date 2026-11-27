@@ -1,0 +1,5 @@
+poutcome	clients	avg_duration_sec	min_sec	max_sec
+failure	490	254.4	5	1579
+other	197	273.8	8	1516
+success	129	338.6	13	1370
+unknown	3705	262.1	4	3025

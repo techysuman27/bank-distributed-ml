@@ -1,0 +1,14 @@
+txn_id,event_offset_s,is_late,late_by_s,age,job,marital,education,default,balance,housing,loan,contact,day,month,duration,campaign,pdays,previous,poutcome,y
+T02909,112.875,0,0,35,technician,married,secondary,no,13658,yes,no,telephone,9,dec,220,2,-1,0,unknown,no
+T01918,110.833,0,0,53,unemployed,married,primary,no,980,yes,no,cellular,3,dec,352,1,-1,0,unknown,yes
+T03351,112.046,0,0,31,admin.,married,secondary,no,389,yes,no,cellular,7,dec,69,1,185,2,failure,no
+T03499,104.03,1,10,58,services,divorced,secondary,no,462,no,no,cellular,13,nov,495,1,93,1,success,yes
+T03890,113.177,0,0,47,management,single,tertiary,no,4402,no,no,telephone,10,dec,805,1,190,1,other,yes
+T03265,72.228,1,40,36,management,single,tertiary,no,613,no,no,cellular,7,aug,86,2,-1,0,unknown,no
+T02849,112.201,0,0,80,retired,married,secondary,no,462,no,no,cellular,7,dec,127,2,-1,0,unknown,no
+T03503,112.975,0,0,32,management,divorced,tertiary,no,883,yes,no,cellular,10,dec,798,1,185,5,other,yes
+T03645,111.044,0,0,58,admin.,single,secondary,no,2223,no,no,cellular,4,dec,1139,2,114,1,success,no
+T03941,112.649,0,0,24,student,single,secondary,no,1847,no,no,cellular,9,dec,390,1,-1,0,unknown,no
+T04459,114.89,0,0,29,management,single,tertiary,no,572,no,no,cellular,16,dec,314,1,195,1,success,yes
+T02450,114.444,0,0,36,management,married,tertiary,no,925,no,no,cellular,14,dec,321,3,189,4,success,yes
+T02993,102.817,1,10,47,housemaid,married,secondary,no,3940,yes,no,cellular,9,nov,171,2,96,5,success,no

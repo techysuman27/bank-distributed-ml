@@ -1,0 +1,9 @@
+txn_id,event_offset_s,is_late,late_by_s,age,job,marital,education,default,balance,housing,loan,contact,day,month,duration,campaign,pdays,previous,poutcome,y
+T04161,3.38,0,0,57,retired,married,secondary,no,1044,no,no,telephone,11,jan,585,1,192,2,success,yes
+T03570,4.209,0,0,50,management,married,tertiary,no,78,yes,no,cellular,14,jan,218,3,161,9,other,no
+T01682,3.795,0,0,65,unknown,married,unknown,no,300,no,no,cellular,12,jan,105,1,-1,0,unknown,no
+T01944,2.251,0,0,40,admin.,divorced,secondary,no,212,no,no,unknown,7,jan,176,1,-1,0,unknown,no
+T01340,4.661,0,0,40,technician,single,tertiary,no,226,no,no,cellular,15,jan,176,2,-1,0,unknown,no
+T02050,4.502,0,0,59,technician,married,primary,no,4198,no,no,cellular,14,jan,309,1,91,10,success,yes
+T02123,4.197,0,0,48,unemployed,married,secondary,no,817,no,no,cellular,14,jan,517,1,282,4,success,yes
+T01178,3.671,0,0,28,self-employed,single,tertiary,no,4579,no,no,cellular,12,jan,409,2,-1,0,unknown,yes

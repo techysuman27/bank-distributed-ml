@@ -1,0 +1,284 @@
+your 131072x1 screen size is bogus. expect trouble
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/27 07:50:42 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Loaded model stages: ['SQLTransformer', 'StringIndexerModel', 'OneHotEncoderModel', 'VectorAssembler', 'RandomForestClassificationModel']
+READY: streaming queries started, waiting for data…
+
+========== Batch 0: 8 transactions scored | flagged YES: 7 (88%) | scored in 1.0s, 29.3s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age           job month   contact poutcome  p_subscribe predicted actual
+T02050   59    technician   jan  cellular  success        0.824       YES    yes
+T04161   57       retired   jan telephone  success        0.810       YES    yes
+T02123   48    unemployed   jan  cellular  success        0.805       YES    yes
+T03570   50    management   jan  cellular    other        0.588       YES     no
+T01178   28 self-employed   jan  cellular  unknown        0.557       YES    yes
+
+========== Batch 1: 136 transactions scored | flagged YES: 50 (37%) | scored in 0.5s, 2.5s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month   contact poutcome  p_subscribe predicted actual
+T03979   66    retired   jan  cellular  success        0.847       YES    yes
+T03203   79    retired   jan telephone  success        0.803       YES    yes
+T02584   52 technician   jan  cellular  success        0.792       YES    yes
+T00050   61     admin.   jan  cellular  success        0.738       YES    yes
+T02189   46     admin.   jan  cellular  success        0.737       YES     no
+
+========== Batch 2: 193 transactions scored | flagged YES: 102 (53%) | scored in 0.4s, 4.5s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age         job month  contact poutcome  p_subscribe predicted actual
+T01486   29  technician   feb cellular  success        0.828       YES    yes
+T03836   29   housemaid   feb cellular  success        0.821       YES    yes
+T02252   37  management   feb cellular  success        0.805       YES    yes
+T02918   41  technician   feb cellular  success        0.799       YES    yes
+T00099   36 blue-collar   feb cellular  success        0.789       YES     no
+
+========== Batch 3: 24 transactions scored | flagged YES: 19 (79%) | scored in 0.3s, 4.5s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age           job month  contact poutcome  p_subscribe predicted actual
+T00985   59 self-employed   feb cellular  success        0.841       YES    yes
+T04151   33    technician   feb cellular  failure        0.648       YES     no
+T00006   35    management   feb cellular  failure        0.645       YES     no
+T01101   59    management   feb cellular  failure        0.622       YES     no
+T03559   61 self-employed   feb cellular  unknown        0.611       YES    yes
+
+========== Batch 4: 34 transactions scored | flagged YES: 30 (88%) | scored in 0.2s, 4.7s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month   contact poutcome  p_subscribe predicted actual
+T03875   26    student   mar  cellular  success        0.842       YES    yes
+T03257   36 management   mar  cellular  success        0.834       YES    yes
+T00493   53     admin.   mar telephone  success        0.828       YES    yes
+T04225   69    retired   mar telephone  success        0.802       YES    yes
+T00658   64    retired   mar  cellular  success        0.774       YES     no
+
+========== Batch 5: 16 transactions scored | flagged YES: 13 (81%) | scored in 0.2s, 4.8s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month   contact poutcome  p_subscribe predicted actual
+T01906   46 management   mar  cellular  success        0.793       YES    yes
+T01867   86    retired   mar telephone    other        0.656       YES     no
+T04084   51 management   mar  cellular  failure        0.654       YES     no
+T01078   38     admin.   mar  cellular  failure        0.644       YES    yes
+T01941   27    student   mar  cellular  unknown        0.592       YES    yes
+
+========== Batch 6: 98 transactions scored | flagged YES: 70 (71%) | scored in 0.3s, 4.8s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age         job month   contact poutcome  p_subscribe predicted actual
+T00200   75     retired   apr telephone  success        0.851       YES    yes
+T02071   80     retired   apr telephone  success        0.834       YES     no
+T03897   36 blue-collar   apr  cellular  success        0.798       YES    yes
+T01174   34  technician   apr  cellular  success        0.759       YES     no
+T03798   30  technician   apr  cellular    other        0.674       YES     no
+
+========== Batch 7: 182 transactions scored | flagged YES: 107 (59%) | scored in 0.3s, 4.7s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age           job month  contact poutcome  p_subscribe predicted actual
+T03696   31    management   apr cellular  success        0.839       YES    yes
+T01755   29    management   apr cellular  success        0.822       YES    yes
+T03685   30        admin.   apr cellular  success        0.809       YES    yes
+T01167   32    technician   apr cellular  success        0.799       YES    yes
+T01375   45 self-employed   apr cellular  success        0.786       YES     no
+
+========== Batch 8: 822 transactions scored | flagged YES: 134 (16%) | scored in 0.5s, 4.7s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month   contact poutcome  p_subscribe predicted actual
+T03177   28     admin.   may telephone  success        0.811       YES    yes
+T01182   34   services   may  cellular  success        0.808       YES    yes
+T04310   40   services   may  cellular  success        0.744       YES     no
+T01780   32 technician   may  cellular  success        0.738       YES     no
+T00398   37 technician   may  cellular  success        0.723       YES     no
+
+========== Batch 9: 515 transactions scored | flagged YES: 51 (10%) | scored in 0.4s, 4.5s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month   contact poutcome  p_subscribe predicted actual
+T01217   29 management   may  cellular  success        0.774       YES     no
+T02666   27    student   may  cellular  success        0.774       YES    yes
+T04233   38 technician   may  cellular  success        0.739       YES    yes
+T03282   33 technician   may  cellular  success        0.731       YES     no
+T04324   83    retired   may telephone  success        0.731       YES     no
+
+========== Batch 10: 355 transactions scored | flagged YES: 53 (15%) | scored in 0.2s, 4.6s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T00157   55     admin.   jun cellular  success        0.839       YES    yes
+T00685   28   services   jun cellular  success        0.836       YES    yes
+T01470   59 technician   jun cellular  success        0.809       YES    yes
+T03332   53 management   jun cellular  success        0.726       YES    yes
+T02697   55 management   jun cellular    other        0.659       YES    yes
+
+========== Batch 11: 208 transactions scored | flagged YES: 19 (9%) | scored in 0.2s, 4.7s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age           job month   contact poutcome  p_subscribe predicted actual
+T00111   21       student   jun  cellular  success        0.808       YES    yes
+T03298   28 self-employed   jun  cellular    other        0.724       YES    yes
+T04466   38    management   jun  cellular    other        0.716       YES    yes
+T00850   55     housemaid   jun  cellular    other        0.706       YES    yes
+T03659   26      services   jun telephone    other        0.698       YES    yes
+
+========== Batch 12: 294 transactions scored | flagged YES: 34 (12%) | scored in 0.3s, 4.9s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T00541   47     admin.   jul cellular  success        0.836       YES    yes
+T03089   31 technician   jul cellular  success        0.832       YES    yes
+T00071   37 management   jul cellular  success        0.826       YES    yes
+T01084   64  housemaid   jul cellular  success        0.785       YES     no
+T01765   29     admin.   jul cellular  failure        0.633       YES     no
+
+========== Batch 13: 393 transactions scored | flagged YES: 29 (7%) | scored in 0.3s, 4.7s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age         job month  contact poutcome  p_subscribe predicted actual
+T04094   69     retired   jul cellular  success        0.843       YES    yes
+T01443   73     retired   jul cellular  success        0.827       YES     no
+T00234   45 blue-collar   jul cellular  success        0.768       YES     no
+T01654   53 blue-collar   jul cellular  success        0.752       YES    yes
+T03589   27  technician   jul cellular    other        0.661       YES     no
+
+========== Batch 14: 304 transactions scored | flagged YES: 156 (51%) | scored in 0.2s, 4.7s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age          job month   contact poutcome  p_subscribe predicted actual
+T04187   52   technician   aug  cellular  success        0.844       YES     no
+T01057   63 entrepreneur   aug telephone  success        0.839       YES    yes
+T01426   36   management   aug  cellular  success        0.838       YES    yes
+T01061   48   management   aug  cellular  success        0.838       YES    yes
+T00620   35   technician   aug  cellular  success        0.831       YES    yes
+
+========== Batch 15: 326 transactions scored | flagged YES: 94 (29%) | scored in 0.2s, 4.8s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T03752   39 technician   aug cellular  success        0.832       YES     no
+T01696   43     admin.   aug cellular  success        0.817       YES    yes
+T04056   29 management   aug cellular    other        0.719       YES     no
+T01380   46     admin.   aug cellular    other        0.692       YES    yes
+T02437   51 technician   aug cellular    other        0.677       YES    yes
+
+========== Batch 16: 66 transactions scored | flagged YES: 37 (56%) | scored in 0.2s, 4.8s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age         job month  contact poutcome  p_subscribe predicted actual
+T03386   38     unknown   sep cellular  success        0.851       YES    yes
+T00348   55  management   sep cellular  success        0.839       YES    yes
+T03371   31     student   sep cellular  success        0.835       YES     no
+T04216   37  unemployed   sep cellular  success        0.811       YES    yes
+T03587   43 blue-collar   sep cellular  success        0.810       YES    yes
+
+========== Batch 17: 33 transactions scored | flagged YES: 15 (45%) | scored in 0.1s, 4.8s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T00856   46 management   sep cellular  success        0.840       YES    yes
+T02267   55     admin.   sep cellular  success        0.800       YES     no
+T02861   31 management   sep cellular    other        0.711       YES     no
+T01905   28    student   sep cellular    other        0.691       YES    yes
+T03318   25 management   sep cellular  failure        0.670       YES    yes
+
+========== Batch 18: 36 transactions scored | flagged YES: 29 (81%) | scored in 0.2s, 4.9s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age           job month  contact poutcome  p_subscribe predicted actual
+T01438   77       retired   oct cellular  success        0.825       YES    yes
+T01125   37    technician   oct cellular  success        0.815       YES    yes
+T04230   62 self-employed   oct cellular  success        0.802       YES    yes
+T00339   63       retired   oct cellular  success        0.790       YES     no
+T04217   53        admin.   oct cellular  success        0.761       YES     no
+
+========== Batch 19: 45 transactions scored | flagged YES: 42 (93%) | scored in 0.1s, 4.8s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T03932   47     admin.   oct cellular  success        0.843       YES    yes
+T01187   71 technician   oct cellular  success        0.834       YES     no
+T03251   54 technician   oct cellular  success        0.826       YES    yes
+T04010   38  housemaid   oct cellular  success        0.808       YES    yes
+T03244   27 management   oct cellular  success        0.790       YES     no
+
+========== Batch 20: 33 transactions scored | flagged YES: 22 (67%) | scored in 0.1s, 4.9s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age         job month  contact poutcome  p_subscribe predicted actual
+T03028   40  management   nov cellular  success        0.840       YES    yes
+T03271   35 blue-collar   jul cellular  success        0.800       YES     no
+T02540   44  technician   nov cellular  success        0.799       YES    yes
+T01761   35  technician   nov cellular  success        0.778       YES    yes
+T02373   43    services   nov cellular  success        0.778       YES    yes
+
+========== Batch 21: 349 transactions scored | flagged YES: 123 (35%) | scored in 0.4s, 5.0s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T02848   38 technician   nov cellular  success        0.811       YES    yes
+T03590   38 management   nov cellular  success        0.730       YES    yes
+T01562   54   services   nov cellular  success        0.683       YES     no
+T02541   31 management   nov cellular    other        0.662       YES    yes
+T01109   43 management   nov cellular    other        0.651       YES     no
+
+========== Batch 22: 13 transactions scored | flagged YES: 11 (85%) | scored in 0.2s, 4.6s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T02450   36 management   dec cellular  success        0.843       YES    yes
+T03645   58     admin.   dec cellular  success        0.812       YES     no
+T03499   58   services   nov cellular  success        0.790       YES    yes
+T04459   29 management   dec cellular  success        0.782       YES    yes
+T02993   47  housemaid   nov cellular  success        0.768       YES     no
+
+========== Batch 23: 23 transactions scored | flagged YES: 11 (48%) | scored in 0.2s, 4.7s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T03006   60     admin.   dec cellular  success        0.836       YES    yes
+T01049   34   services   dec cellular  success        0.836       YES    yes
+T00329   35 unemployed   dec cellular  success        0.818       YES    yes
+T01604   32 technician   dec cellular  success        0.756       YES     no
+T01871   25    student   dec cellular    other        0.671       YES     no
+
+========== Batch 26: 1 transactions scored | flagged YES: 0 (0%) | scored in 0.2s, 14.8s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age         job month contact poutcome  p_subscribe predicted actual
+T01107   35 blue-collar   oct unknown  failure        0.401        no     no
+
+========== Batch 27: 2 transactions scored | flagged YES: 2 (100%) | scored in 0.1s, 4.8s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T04424   45 management   oct cellular  failure        0.624       YES    yes
+T00738   36 technician   oct cellular  unknown        0.563       YES    yes
+
+========== Batch 29: 11 transactions scored | flagged YES: 4 (36%) | scored in 0.1s, 9.9s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age           job month   contact poutcome  p_subscribe predicted actual
+T02038   30    management   nov  cellular    other        0.609       YES    yes
+T03378   45        admin.   nov  cellular  failure        0.555       YES     no
+T02097   58    management   nov telephone    other        0.553       YES     no
+T01583   46   blue-collar   nov telephone    other        0.505       YES     no
+T00697   41 self-employed   nov  cellular  unknown        0.481        no     no
+
+========== Batch 30: 1 transactions scored | flagged YES: 1 (100%) | scored in 0.1s, 4.8s since previous batch ==========
+Top 5 most likely subscribers in this batch (call these first):
+txn_id  age        job month  contact poutcome  p_subscribe predicted actual
+T02933   28 management   dec cellular  unknown        0.557       YES     no
+
+--- Micro-batch metrics for query 'live_predictions' ---
+batch   rows  total ms  addBatch  getBatch latestOffset walCommit
+    0      8      2923      2009        58           96        75
+    1    136       919       677        14           54        39
+    2    193       826       601        14           40        53
+    3     24       641       443        13           42        44
+    4     34       554       364        13           38        35
+    5     16       569       339        12           42        39
+    6     98       617       407        15           53        39
+    7    182       632       449        11           43        34
+    8    822       788       608        11           46        35
+    9    515       703       505        12           59        43
+   10    355       545       365         8           40        34
+   11    208       448       284         9           42        34
+   12    294       608       434        13           51        34
+   13    393       574       412         8           38        31
+   14    304       466       307         9           39        34
+   15    326       451       286         8           44        36
+   16     66       427       258        10           52        33
+   17     33       404       245         8           51        31
+   18     36       444       262        10           60        37
+   19     45       399       239         7           50        32
+   20     33       408       253         8           38        31
+   21    349       766       591         8           51        39
+   22     13       560       356        13           50        42
+   23     23       523       353         8           46        36
+   26      1       494       336        10           47        33
+   27      2       387       244         6           41        34
+   29     11       391       223         8           57        37
+   30      1       387       221         8           59        31
+
+=== STREAM SUMMARY ===
+Transactions scored      : 4521
+Flagged as likely YES    : 1265 (28.0%)
+Actual YES among flagged : 26.2%  (vs 11.5% base rate; illustrative only, see caveat)
+Predictions saved to     : 05_spark_streaming/results/stream2_predictions.csv

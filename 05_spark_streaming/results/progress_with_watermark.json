@@ -1,0 +1,2094 @@
+[
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:55:07.281Z",
+  "batchId": 0,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "latestOffset": 20,
+   "triggerExecution": 42
+  },
+  "eventTime": {
+   "watermark": "1970-01-01T00:00:00.000Z"
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": null,
+    "endOffset": null,
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:55:20.000Z",
+  "batchId": 0,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "latestOffset": 10,
+   "triggerExecution": 11
+  },
+  "eventTime": {
+   "watermark": "1970-01-01T00:00:00.000Z"
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": null,
+    "endOffset": null,
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:55:30.000Z",
+  "batchId": 0,
+  "numInputRows": 8,
+  "inputRowsPerSecond": 1.6,
+  "processedRowsPerSecond": 1.1190376276402294,
+  "durationMs": {
+   "addBatch": 5515,
+   "commitOffsets": 66,
+   "getBatch": 168,
+   "latestOffset": 84,
+   "queryPlanning": 1216,
+   "triggerExecution": 7149,
+   "walCommit": 76
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:55:23.833Z",
+   "max": "2026-11-27T07:55:24.661Z",
+   "min": "2026-11-27T07:55:22.251Z",
+   "watermark": "1970-01-01T00:00:00.000Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 1,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 134,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 21,
+    "commitTimeMs": 677,
+    "memoryUsedBytes": 1280,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 0,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 704
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": null,
+    "endOffset": {
+     "logOffset": 0
+    },
+    "latestOffset": null,
+    "numInputRows": 8,
+    "inputRowsPerSecond": 1.6,
+    "processedRowsPerSecond": 1.1190376276402294
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:55:37.158Z",
+  "batchId": 1,
+  "numInputRows": 329,
+  "inputRowsPerSecond": 45.96255937412685,
+  "processedRowsPerSecond": 234.33048433048435,
+  "durationMs": {
+   "addBatch": 1046,
+   "commitOffsets": 46,
+   "getBatch": 21,
+   "latestOffset": 66,
+   "queryPlanning": 142,
+   "triggerExecution": 1404,
+   "walCommit": 64
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:55:30.446Z",
+   "max": "2026-11-27T07:55:34.950Z",
+   "min": "2026-11-27T07:55:25.571Z",
+   "watermark": "2026-11-27T07:55:04.661Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 2,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 137,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 33,
+    "commitTimeMs": 339,
+    "memoryUsedBytes": 2400,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 8,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 960
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 0
+    },
+    "endOffset": {
+     "logOffset": 1
+    },
+    "latestOffset": null,
+    "numInputRows": 329,
+    "inputRowsPerSecond": 45.96255937412685,
+    "processedRowsPerSecond": 234.33048433048435
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:55:40.000Z",
+  "batchId": 2,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "addBatch": 510,
+   "commitOffsets": 124,
+   "getBatch": 1,
+   "latestOffset": 3,
+   "queryPlanning": 76,
+   "triggerExecution": 766,
+   "walCommit": 43
+  },
+  "eventTime": {
+   "watermark": "2026-11-27T07:55:14.950Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 2,
+    "numRowsUpdated": 0,
+    "allUpdatesTimeMs": 87,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 20,
+    "commitTimeMs": 551,
+    "memoryUsedBytes": 2336,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 16,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 960
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 1
+    },
+    "endOffset": {
+     "logOffset": 1
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:55:45.001Z",
+  "batchId": 3,
+  "numInputRows": 24,
+  "inputRowsPerSecond": 4.799040191961607,
+  "processedRowsPerSecond": 26.637069922308545,
+  "durationMs": {
+   "addBatch": 564,
+   "commitOffsets": 153,
+   "getBatch": 16,
+   "latestOffset": 56,
+   "queryPlanning": 58,
+   "triggerExecution": 901,
+   "walCommit": 40
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:55:36.224Z",
+   "max": "2026-11-27T07:55:38.633Z",
+   "min": "2026-11-27T07:55:29.128Z",
+   "watermark": "2026-11-27T07:55:14.950Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 2,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 107,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 5,
+    "commitTimeMs": 313,
+    "memoryUsedBytes": 2560,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 24,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 960
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 1
+    },
+    "endOffset": {
+     "logOffset": 2
+    },
+    "latestOffset": null,
+    "numInputRows": 24,
+    "inputRowsPerSecond": 4.799040191961607,
+    "processedRowsPerSecond": 26.637069922308545
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:55:50.000Z",
+  "batchId": 4,
+  "numInputRows": 34,
+  "inputRowsPerSecond": 6.801360272054412,
+  "processedRowsPerSecond": 39.08045977011494,
+  "durationMs": {
+   "addBatch": 635,
+   "commitOffsets": 39,
+   "getBatch": 17,
+   "latestOffset": 91,
+   "queryPlanning": 44,
+   "triggerExecution": 870,
+   "walCommit": 40
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:55:41.565Z",
+   "max": "2026-11-27T07:55:44.979Z",
+   "min": "2026-11-27T07:55:30.785Z",
+   "watermark": "2026-11-27T07:55:18.633Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 142,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 22,
+    "commitTimeMs": 330,
+    "memoryUsedBytes": 2688,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 32,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1200
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 2
+    },
+    "endOffset": {
+     "logOffset": 3
+    },
+    "latestOffset": null,
+    "numInputRows": 34,
+    "inputRowsPerSecond": 6.801360272054412,
+    "processedRowsPerSecond": 39.08045977011494
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:55:55.001Z",
+  "batchId": 5,
+  "numInputRows": 16,
+  "inputRowsPerSecond": 3.199360127974405,
+  "processedRowsPerSecond": 17.448200654307524,
+  "durationMs": {
+   "addBatch": 702,
+   "commitOffsets": 42,
+   "getBatch": 17,
+   "latestOffset": 55,
+   "queryPlanning": 57,
+   "triggerExecution": 917,
+   "walCommit": 40
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:55:47.509Z",
+   "max": "2026-11-27T07:55:49.807Z",
+   "min": "2026-11-27T07:55:45.007Z",
+   "watermark": "2026-11-27T07:55:24.979Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 100,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 20,
+    "commitTimeMs": 324,
+    "memoryUsedBytes": 2720,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 40,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1200
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 3
+    },
+    "endOffset": {
+     "logOffset": 4
+    },
+    "latestOffset": null,
+    "numInputRows": 16,
+    "inputRowsPerSecond": 3.199360127974405,
+    "processedRowsPerSecond": 17.448200654307524
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:00.000Z",
+  "batchId": 6,
+  "numInputRows": 98,
+  "inputRowsPerSecond": 19.603920784156834,
+  "processedRowsPerSecond": 119.95104039167687,
+  "durationMs": {
+   "addBatch": 614,
+   "commitOffsets": 35,
+   "getBatch": 14,
+   "latestOffset": 63,
+   "queryPlanning": 44,
+   "triggerExecution": 817,
+   "walCommit": 41
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:55:53.362Z",
+   "max": "2026-11-27T07:55:54.995Z",
+   "min": "2026-11-27T07:55:50.182Z",
+   "watermark": "2026-11-27T07:55:29.807Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 4,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 74,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 27,
+    "commitTimeMs": 361,
+    "memoryUsedBytes": 2856,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 48,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1448
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 4
+    },
+    "endOffset": {
+     "logOffset": 5
+    },
+    "latestOffset": null,
+    "numInputRows": 98,
+    "inputRowsPerSecond": 19.603920784156834,
+    "processedRowsPerSecond": 119.95104039167687
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:05.000Z",
+  "batchId": 7,
+  "numInputRows": 182,
+  "inputRowsPerSecond": 36.4,
+  "processedRowsPerSecond": 245.6140350877193,
+  "durationMs": {
+   "addBatch": 473,
+   "commitOffsets": 70,
+   "getBatch": 20,
+   "latestOffset": 52,
+   "queryPlanning": 72,
+   "triggerExecution": 740,
+   "walCommit": 47
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:55:56.592Z",
+   "max": "2026-11-27T07:55:59.674Z",
+   "min": "2026-11-27T07:55:55.007Z",
+   "watermark": "2026-11-27T07:55:34.995Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 51,
+    "numRowsRemoved": 1,
+    "allRemovalsTimeMs": 47,
+    "commitTimeMs": 301,
+    "memoryUsedBytes": 2992,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 56,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1224
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 5
+    },
+    "endOffset": {
+     "logOffset": 6
+    },
+    "latestOffset": null,
+    "numInputRows": 182,
+    "inputRowsPerSecond": 36.4,
+    "processedRowsPerSecond": 245.6140350877193
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:10.000Z",
+  "batchId": 8,
+  "numInputRows": 822,
+  "inputRowsPerSecond": 164.4,
+  "processedRowsPerSecond": 947.0046082949309,
+  "durationMs": {
+   "addBatch": 634,
+   "commitOffsets": 35,
+   "getBatch": 13,
+   "latestOffset": 62,
+   "queryPlanning": 58,
+   "triggerExecution": 867,
+   "walCommit": 57
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:03.134Z",
+   "max": "2026-11-27T07:56:04.980Z",
+   "min": "2026-11-27T07:55:50.968Z",
+   "watermark": "2026-11-27T07:55:39.674Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 4,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 79,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 24,
+    "commitTimeMs": 372,
+    "memoryUsedBytes": 3008,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 64,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1464
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 6
+    },
+    "endOffset": {
+     "logOffset": 7
+    },
+    "latestOffset": null,
+    "numInputRows": 822,
+    "inputRowsPerSecond": 164.4,
+    "processedRowsPerSecond": 947.0046082949309
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:15.000Z",
+  "batchId": 9,
+  "numInputRows": 515,
+  "inputRowsPerSecond": 103.0,
+  "processedRowsPerSecond": 742.0749279538906,
+  "durationMs": {
+   "addBatch": 436,
+   "commitOffsets": 88,
+   "getBatch": 13,
+   "latestOffset": 57,
+   "queryPlanning": 56,
+   "triggerExecution": 694,
+   "walCommit": 40
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:07.326Z",
+   "max": "2026-11-27T07:56:09.977Z",
+   "min": "2026-11-27T07:55:28.733Z",
+   "watermark": "2026-11-27T07:55:44.980Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 82,
+    "numRowsRemoved": 1,
+    "allRemovalsTimeMs": 22,
+    "commitTimeMs": 253,
+    "memoryUsedBytes": 3120,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 72,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1224
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 7
+    },
+    "endOffset": {
+     "logOffset": 8
+    },
+    "latestOffset": null,
+    "numInputRows": 515,
+    "inputRowsPerSecond": 103.0,
+    "processedRowsPerSecond": 742.0749279538906
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:20.000Z",
+  "batchId": 10,
+  "numInputRows": 355,
+  "inputRowsPerSecond": 71.0,
+  "processedRowsPerSecond": 488.30811554332877,
+  "durationMs": {
+   "addBatch": 475,
+   "commitOffsets": 64,
+   "getBatch": 12,
+   "latestOffset": 89,
+   "queryPlanning": 45,
+   "triggerExecution": 726,
+   "walCommit": 37
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:10.880Z",
+   "max": "2026-11-27T07:56:14.986Z",
+   "min": "2026-11-27T07:55:31.554Z",
+   "watermark": "2026-11-27T07:55:49.977Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 4,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 66,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 27,
+    "commitTimeMs": 331,
+    "memoryUsedBytes": 2984,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 80,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1440
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 8
+    },
+    "endOffset": {
+     "logOffset": 9
+    },
+    "latestOffset": null,
+    "numInputRows": 355,
+    "inputRowsPerSecond": 71.0,
+    "processedRowsPerSecond": 488.30811554332877
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:25.000Z",
+  "batchId": 11,
+  "numInputRows": 208,
+  "inputRowsPerSecond": 41.6,
+  "processedRowsPerSecond": 354.94880546075086,
+  "durationMs": {
+   "addBatch": 350,
+   "commitOffsets": 95,
+   "getBatch": 11,
+   "latestOffset": 43,
+   "queryPlanning": 47,
+   "triggerExecution": 586,
+   "walCommit": 36
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:15.386Z",
+   "max": "2026-11-27T07:56:19.677Z",
+   "min": "2026-11-27T07:56:05.049Z",
+   "watermark": "2026-11-27T07:55:54.986Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 56,
+    "numRowsRemoved": 1,
+    "allRemovalsTimeMs": 32,
+    "commitTimeMs": 173,
+    "memoryUsedBytes": 3072,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 88,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1200
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 9
+    },
+    "endOffset": {
+     "logOffset": 10
+    },
+    "latestOffset": null,
+    "numInputRows": 208,
+    "inputRowsPerSecond": 41.6,
+    "processedRowsPerSecond": 354.94880546075086
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:30.001Z",
+  "batchId": 12,
+  "numInputRows": 294,
+  "inputRowsPerSecond": 58.78824235152969,
+  "processedRowsPerSecond": 468.1528662420382,
+  "durationMs": {
+   "addBatch": 457,
+   "commitOffsets": 30,
+   "getBatch": 18,
+   "latestOffset": 44,
+   "queryPlanning": 35,
+   "triggerExecution": 628,
+   "walCommit": 41
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:22.709Z",
+   "max": "2026-11-27T07:56:24.993Z",
+   "min": "2026-11-27T07:55:43.147Z",
+   "watermark": "2026-11-27T07:55:59.677Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 4,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 79,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 14,
+    "commitTimeMs": 248,
+    "memoryUsedBytes": 2968,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 96,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1448
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 10
+    },
+    "endOffset": {
+     "logOffset": 11
+    },
+    "latestOffset": null,
+    "numInputRows": 294,
+    "inputRowsPerSecond": 58.78824235152969,
+    "processedRowsPerSecond": 468.1528662420382
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:35.000Z",
+  "batchId": 13,
+  "numInputRows": 393,
+  "inputRowsPerSecond": 78.61572314462893,
+  "processedRowsPerSecond": 562.2317596566523,
+  "durationMs": {
+   "addBatch": 529,
+   "commitOffsets": 31,
+   "getBatch": 10,
+   "latestOffset": 45,
+   "queryPlanning": 45,
+   "triggerExecution": 699,
+   "walCommit": 36
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:27.641Z",
+   "max": "2026-11-27T07:56:29.990Z",
+   "min": "2026-11-27T07:55:48.654Z",
+   "watermark": "2026-11-27T07:56:04.993Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 75,
+    "numRowsRemoved": 1,
+    "allRemovalsTimeMs": 38,
+    "commitTimeMs": 204,
+    "memoryUsedBytes": 3104,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 104,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1224
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 11
+    },
+    "endOffset": {
+     "logOffset": 12
+    },
+    "latestOffset": null,
+    "numInputRows": 393,
+    "inputRowsPerSecond": 78.61572314462893,
+    "processedRowsPerSecond": 562.2317596566523
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:40.000Z",
+  "batchId": 14,
+  "numInputRows": 304,
+  "inputRowsPerSecond": 60.8,
+  "processedRowsPerSecond": 418.73278236914604,
+  "durationMs": {
+   "addBatch": 536,
+   "commitOffsets": 41,
+   "getBatch": 10,
+   "latestOffset": 55,
+   "queryPlanning": 44,
+   "triggerExecution": 726,
+   "walCommit": 36
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:32.580Z",
+   "max": "2026-11-27T07:56:34.903Z",
+   "min": "2026-11-27T07:55:53.919Z",
+   "watermark": "2026-11-27T07:56:09.990Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 4,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 88,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 23,
+    "commitTimeMs": 276,
+    "memoryUsedBytes": 3008,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 112,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1464
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 12
+    },
+    "endOffset": {
+     "logOffset": 13
+    },
+    "latestOffset": null,
+    "numInputRows": 304,
+    "inputRowsPerSecond": 60.8,
+    "processedRowsPerSecond": 418.73278236914604
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:45.000Z",
+  "batchId": 15,
+  "numInputRows": 326,
+  "inputRowsPerSecond": 65.2,
+  "processedRowsPerSecond": 432.3607427055703,
+  "durationMs": {
+   "addBatch": 506,
+   "commitOffsets": 82,
+   "getBatch": 9,
+   "latestOffset": 52,
+   "queryPlanning": 58,
+   "triggerExecution": 754,
+   "walCommit": 42
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:36.462Z",
+   "max": "2026-11-27T07:56:39.907Z",
+   "min": "2026-11-27T07:55:55.231Z",
+   "watermark": "2026-11-27T07:56:14.903Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 101,
+    "numRowsRemoved": 1,
+    "allRemovalsTimeMs": 7,
+    "commitTimeMs": 319,
+    "memoryUsedBytes": 3120,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 120,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1224
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 13
+    },
+    "endOffset": {
+     "logOffset": 14
+    },
+    "latestOffset": null,
+    "numInputRows": 326,
+    "inputRowsPerSecond": 65.2,
+    "processedRowsPerSecond": 432.3607427055703
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:50.000Z",
+  "batchId": 16,
+  "numInputRows": 66,
+  "inputRowsPerSecond": 13.2,
+  "processedRowsPerSecond": 97.20176730486008,
+  "durationMs": {
+   "addBatch": 377,
+   "commitOffsets": 169,
+   "getBatch": 10,
+   "latestOffset": 47,
+   "queryPlanning": 33,
+   "triggerExecution": 679,
+   "walCommit": 38
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:28.460Z",
+   "max": "2026-11-27T07:56:44.837Z",
+   "min": "2026-11-27T07:56:01.192Z",
+   "watermark": "2026-11-27T07:56:19.907Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 4,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 75,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 12,
+    "commitTimeMs": 278,
+    "memoryUsedBytes": 2992,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 128,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1448
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 14
+    },
+    "endOffset": {
+     "logOffset": 15
+    },
+    "latestOffset": null,
+    "numInputRows": 66,
+    "inputRowsPerSecond": 13.2,
+    "processedRowsPerSecond": 97.20176730486008
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:56:55.000Z",
+  "batchId": 17,
+  "numInputRows": 33,
+  "inputRowsPerSecond": 6.6,
+  "processedRowsPerSecond": 35.29411764705882,
+  "durationMs": {
+   "addBatch": 749,
+   "commitOffsets": 38,
+   "getBatch": 9,
+   "latestOffset": 49,
+   "queryPlanning": 29,
+   "triggerExecution": 935,
+   "walCommit": 59
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:32.546Z",
+   "max": "2026-11-27T07:56:49.444Z",
+   "min": "2026-11-27T07:56:05.028Z",
+   "watermark": "2026-11-27T07:56:24.837Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 82,
+    "numRowsRemoved": 1,
+    "allRemovalsTimeMs": 93,
+    "commitTimeMs": 518,
+    "memoryUsedBytes": 3104,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 136,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1224
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 15
+    },
+    "endOffset": {
+     "logOffset": 16
+    },
+    "latestOffset": null,
+    "numInputRows": 33,
+    "inputRowsPerSecond": 6.6,
+    "processedRowsPerSecond": 35.29411764705882
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:00.001Z",
+  "batchId": 18,
+  "numInputRows": 36,
+  "inputRowsPerSecond": 7.198560287942411,
+  "processedRowsPerSecond": 43.21728691476591,
+  "durationMs": {
+   "addBatch": 569,
+   "commitOffsets": 34,
+   "getBatch": 9,
+   "latestOffset": 127,
+   "queryPlanning": 34,
+   "triggerExecution": 833,
+   "walCommit": 57
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:47.645Z",
+   "max": "2026-11-27T07:56:54.870Z",
+   "min": "2026-11-27T07:56:10.618Z",
+   "watermark": "2026-11-27T07:56:29.444Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 4,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 86,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 55,
+    "commitTimeMs": 344,
+    "memoryUsedBytes": 2904,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 144,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1472
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 16
+    },
+    "endOffset": {
+     "logOffset": 17
+    },
+    "latestOffset": null,
+    "numInputRows": 36,
+    "inputRowsPerSecond": 7.198560287942411,
+    "processedRowsPerSecond": 43.21728691476591
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:05.001Z",
+  "batchId": 19,
+  "numInputRows": 45,
+  "inputRowsPerSecond": 9.0,
+  "processedRowsPerSecond": 71.65605095541402,
+  "durationMs": {
+   "addBatch": 442,
+   "commitOffsets": 37,
+   "getBatch": 9,
+   "latestOffset": 57,
+   "queryPlanning": 33,
+   "triggerExecution": 628,
+   "walCommit": 48
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:56.651Z",
+   "max": "2026-11-27T07:56:59.661Z",
+   "min": "2026-11-27T07:56:16.311Z",
+   "watermark": "2026-11-27T07:56:34.870Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 51,
+    "numRowsRemoved": 1,
+    "allRemovalsTimeMs": 46,
+    "commitTimeMs": 291,
+    "memoryUsedBytes": 3040,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 152,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1248
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 17
+    },
+    "endOffset": {
+     "logOffset": 18
+    },
+    "latestOffset": null,
+    "numInputRows": 45,
+    "inputRowsPerSecond": 9.0,
+    "processedRowsPerSecond": 71.65605095541402
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:10.000Z",
+  "batchId": 20,
+  "numInputRows": 33,
+  "inputRowsPerSecond": 6.601320264052811,
+  "processedRowsPerSecond": 50.61349693251533,
+  "durationMs": {
+   "addBatch": 408,
+   "commitOffsets": 102,
+   "getBatch": 9,
+   "latestOffset": 58,
+   "queryPlanning": 31,
+   "triggerExecution": 652,
+   "walCommit": 41
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:57.865Z",
+   "max": "2026-11-27T07:57:04.946Z",
+   "min": "2026-11-27T07:56:20.381Z",
+   "watermark": "2026-11-27T07:56:39.661Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 4,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 43,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 25,
+    "commitTimeMs": 334,
+    "memoryUsedBytes": 3032,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 160,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1464
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 18
+    },
+    "endOffset": {
+     "logOffset": 19
+    },
+    "latestOffset": null,
+    "numInputRows": 33,
+    "inputRowsPerSecond": 6.601320264052811,
+    "processedRowsPerSecond": 50.61349693251533
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:15.001Z",
+  "batchId": 21,
+  "numInputRows": 349,
+  "inputRowsPerSecond": 69.7860427914417,
+  "processedRowsPerSecond": 490.16853932584274,
+  "durationMs": {
+   "addBatch": 549,
+   "commitOffsets": 30,
+   "getBatch": 14,
+   "latestOffset": 52,
+   "queryPlanning": 26,
+   "triggerExecution": 712,
+   "walCommit": 40
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:57:05.235Z",
+   "max": "2026-11-27T07:57:09.608Z",
+   "min": "2026-11-27T07:56:25.041Z",
+   "watermark": "2026-11-27T07:56:44.946Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 118,
+    "numRowsRemoved": 1,
+    "allRemovalsTimeMs": 39,
+    "commitTimeMs": 392,
+    "memoryUsedBytes": 3152,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 168,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 19
+    },
+    "endOffset": {
+     "logOffset": 20
+    },
+    "latestOffset": null,
+    "numInputRows": 349,
+    "inputRowsPerSecond": 69.7860427914417,
+    "processedRowsPerSecond": 490.16853932584274
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:20.001Z",
+  "batchId": 22,
+  "numInputRows": 13,
+  "inputRowsPerSecond": 2.6,
+  "processedRowsPerSecond": 21.922428330522767,
+  "durationMs": {
+   "addBatch": 431,
+   "commitOffsets": 37,
+   "getBatch": 9,
+   "latestOffset": 47,
+   "queryPlanning": 29,
+   "triggerExecution": 593,
+   "walCommit": 37
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:57:08.169Z",
+   "max": "2026-11-27T07:57:14.890Z",
+   "min": "2026-11-27T07:56:32.228Z",
+   "watermark": "2026-11-27T07:56:49.608Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 4,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 41,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 14,
+    "commitTimeMs": 436,
+    "memoryUsedBytes": 3040,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 176,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1464
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 20
+    },
+    "endOffset": {
+     "logOffset": 21
+    },
+    "latestOffset": null,
+    "numInputRows": 13,
+    "inputRowsPerSecond": 2.6,
+    "processedRowsPerSecond": 21.922428330522767
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:25.001Z",
+  "batchId": 23,
+  "numInputRows": 23,
+  "inputRowsPerSecond": 4.6,
+  "processedRowsPerSecond": 39.51890034364261,
+  "durationMs": {
+   "addBatch": 425,
+   "commitOffsets": 31,
+   "getBatch": 9,
+   "latestOffset": 47,
+   "queryPlanning": 31,
+   "triggerExecution": 582,
+   "walCommit": 36
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:57:01.948Z",
+   "max": "2026-11-27T07:57:19.910Z",
+   "min": "2026-11-27T07:56:35.809Z",
+   "watermark": "2026-11-27T07:56:54.890Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 2,
+    "allUpdatesTimeMs": 48,
+    "numRowsRemoved": 1,
+    "allRemovalsTimeMs": 72,
+    "commitTimeMs": 305,
+    "memoryUsedBytes": 3152,
+    "numRowsDroppedByWatermark": 1,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 184,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 21
+    },
+    "endOffset": {
+     "logOffset": 22
+    },
+    "latestOffset": null,
+    "numInputRows": 23,
+    "inputRowsPerSecond": 4.6,
+    "processedRowsPerSecond": 39.51890034364261
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:30.001Z",
+  "batchId": 24,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "addBatch": 403,
+   "commitOffsets": 80,
+   "getBatch": 13,
+   "latestOffset": 57,
+   "queryPlanning": 46,
+   "triggerExecution": 653,
+   "walCommit": 50
+  },
+  "eventTime": {
+   "watermark": "2026-11-27T07:56:59.910Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 0,
+    "allUpdatesTimeMs": 23,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 31,
+    "commitTimeMs": 301,
+    "memoryUsedBytes": 2720,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 192,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 22
+    },
+    "endOffset": {
+     "logOffset": 23
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:35.000Z",
+  "batchId": 25,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "addBatch": 355,
+   "commitOffsets": 30,
+   "getBatch": 11,
+   "latestOffset": 45,
+   "queryPlanning": 39,
+   "triggerExecution": 518,
+   "walCommit": 34
+  },
+  "eventTime": {
+   "watermark": "2026-11-27T07:56:59.910Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 0,
+    "allUpdatesTimeMs": 19,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 2,
+    "commitTimeMs": 247,
+    "memoryUsedBytes": 2720,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 200,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 23
+    },
+    "endOffset": {
+     "logOffset": 24
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:40.001Z",
+  "batchId": 26,
+  "numInputRows": 1,
+  "inputRowsPerSecond": 0.1999600079984003,
+  "processedRowsPerSecond": 1.375515818431912,
+  "durationMs": {
+   "addBatch": 452,
+   "commitOffsets": 34,
+   "getBatch": 10,
+   "latestOffset": 49,
+   "queryPlanning": 65,
+   "triggerExecution": 727,
+   "walCommit": 111
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:51.200Z",
+   "max": "2026-11-27T07:56:51.200Z",
+   "min": "2026-11-27T07:56:51.200Z",
+   "watermark": "2026-11-27T07:56:59.910Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 57,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 5,
+    "commitTimeMs": 327,
+    "memoryUsedBytes": 2832,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 208,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 24
+    },
+    "endOffset": {
+     "logOffset": 25
+    },
+    "latestOffset": null,
+    "numInputRows": 1,
+    "inputRowsPerSecond": 0.1999600079984003,
+    "processedRowsPerSecond": 1.375515818431912
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:45.000Z",
+  "batchId": 27,
+  "numInputRows": 2,
+  "inputRowsPerSecond": 0.40008001600320064,
+  "processedRowsPerSecond": 3.327787021630616,
+  "durationMs": {
+   "addBatch": 456,
+   "commitOffsets": 30,
+   "getBatch": 6,
+   "latestOffset": 42,
+   "queryPlanning": 25,
+   "triggerExecution": 601,
+   "walCommit": 35
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:56:55.892Z",
+   "max": "2026-11-27T07:56:56.158Z",
+   "min": "2026-11-27T07:56:55.627Z",
+   "watermark": "2026-11-27T07:56:59.910Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 32,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 1,
+    "commitTimeMs": 241,
+    "memoryUsedBytes": 2832,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 216,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 25
+    },
+    "endOffset": {
+     "logOffset": 26
+    },
+    "latestOffset": null,
+    "numInputRows": 2,
+    "inputRowsPerSecond": 0.40008001600320064,
+    "processedRowsPerSecond": 3.327787021630616
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:50.001Z",
+  "batchId": 28,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "addBatch": 277,
+   "commitOffsets": 66,
+   "getBatch": 7,
+   "latestOffset": 49,
+   "queryPlanning": 26,
+   "triggerExecution": 465,
+   "walCommit": 37
+  },
+  "eventTime": {
+   "watermark": "2026-11-27T07:56:59.910Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 0,
+    "allUpdatesTimeMs": 13,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 2,
+    "commitTimeMs": 264,
+    "memoryUsedBytes": 2720,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 224,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 26
+    },
+    "endOffset": {
+     "logOffset": 27
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:57:55.000Z",
+  "batchId": 29,
+  "numInputRows": 11,
+  "inputRowsPerSecond": 2.200440088017604,
+  "processedRowsPerSecond": 22.77432712215321,
+  "durationMs": {
+   "addBatch": 269,
+   "commitOffsets": 69,
+   "getBatch": 8,
+   "latestOffset": 66,
+   "queryPlanning": 24,
+   "triggerExecution": 483,
+   "walCommit": 45
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:57:06.254Z",
+   "max": "2026-11-27T07:57:09.531Z",
+   "min": "2026-11-27T07:57:05.441Z",
+   "watermark": "2026-11-27T07:56:59.910Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 28,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 3,
+    "commitTimeMs": 214,
+    "memoryUsedBytes": 2832,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 232,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 27
+    },
+    "endOffset": {
+     "logOffset": 28
+    },
+    "latestOffset": null,
+    "numInputRows": 11,
+    "inputRowsPerSecond": 2.200440088017604,
+    "processedRowsPerSecond": 22.77432712215321
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:58:00.001Z",
+  "batchId": 30,
+  "numInputRows": 1,
+  "inputRowsPerSecond": 0.1999600079984003,
+  "processedRowsPerSecond": 1.773049645390071,
+  "durationMs": {
+   "addBatch": 341,
+   "commitOffsets": 65,
+   "getBatch": 8,
+   "latestOffset": 84,
+   "queryPlanning": 27,
+   "triggerExecution": 564,
+   "walCommit": 36
+  },
+  "eventTime": {
+   "avg": "2026-11-27T07:57:12.910Z",
+   "max": "2026-11-27T07:57:12.910Z",
+   "min": "2026-11-27T07:57:12.910Z",
+   "watermark": "2026-11-27T07:56:59.910Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 1,
+    "allUpdatesTimeMs": 40,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 4,
+    "commitTimeMs": 344,
+    "memoryUsedBytes": 2832,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 240,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 28
+    },
+    "endOffset": {
+     "logOffset": 29
+    },
+    "latestOffset": null,
+    "numInputRows": 1,
+    "inputRowsPerSecond": 0.1999600079984003,
+    "processedRowsPerSecond": 1.773049645390071
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "0cccda8f-dcc4-45df-937f-7af060a82f42",
+  "runId": "31a21c48-2d59-4f21-b00a-b6847c7d1e8e",
+  "name": "with_watermark",
+  "timestamp": "2026-11-27T07:58:15.000Z",
+  "batchId": 31,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "latestOffset": 5,
+   "triggerExecution": 6
+  },
+  "eventTime": {
+   "watermark": "2026-11-27T07:56:59.910Z"
+  },
+  "stateOperators": [
+   {
+    "operatorName": "stateStoreSave",
+    "numRowsTotal": 3,
+    "numRowsUpdated": 0,
+    "allUpdatesTimeMs": 40,
+    "numRowsRemoved": 0,
+    "allRemovalsTimeMs": 4,
+    "commitTimeMs": 344,
+    "memoryUsedBytes": 2832,
+    "numRowsDroppedByWatermark": 0,
+    "numShufflePartitions": 4,
+    "numStateStoreInstances": 4,
+    "customMetrics": {
+     "loadedMapCacheHitCount": 240,
+     "loadedMapCacheMissCount": 0,
+     "stateOnCurrentVersionSizeBytes": 1256
+    }
+   }
+  ],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 29
+    },
+    "endOffset": {
+     "logOffset": 29
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ }
+]

@@ -1,0 +1,115 @@
+{
+ "partition_strategies": [
+  {
+   "strategy": "round-robin  repartition(8)",
+   "partitions": 8,
+   "empty": 0,
+   "smallest": 56512,
+   "largest": 56514,
+   "skew (largest / average)": 1.0
+  },
+  {
+   "strategy": "hash by job  repartition(8,'job')",
+   "partitions": 8,
+   "empty": 2,
+   "smallest": 0,
+   "largest": 144700,
+   "skew (largest / average)": 2.56
+  },
+  {
+   "strategy": "range by age repartitionByRange(8)",
+   "partitions": 8,
+   "empty": 0,
+   "smallest": 49500,
+   "largest": 63200,
+   "skew (largest / average)": 1.12
+  },
+  {
+   "strategy": "coalesce(2)",
+   "partitions": 2,
+   "empty": 0,
+   "smallest": 226050,
+   "largest": 226050,
+   "skew (largest / average)": 1.0
+  }
+ ],
+ "groupby_speed": [
+  {
+   "strategy": "round-robin  repartition(8)",
+   "groupBy(job) seconds": 0.417
+  },
+  {
+   "strategy": "hash by job  repartition(8,'job')",
+   "groupBy(job) seconds": 0.244
+  },
+  {
+   "strategy": "range by age repartitionByRange(8)",
+   "groupBy(job) seconds": 0.299
+  },
+  {
+   "strategy": "coalesce(2)",
+   "groupBy(job) seconds": 0.21
+  }
+ ],
+ "training_vs_partitions": [
+  {
+   "partitions": 1,
+   "train_seconds": 3.71,
+   "test_auc_pr": 0.3576,
+   "iterations": 15,
+   "speed-up vs 1": 1.0
+  },
+  {
+   "partitions": 2,
+   "train_seconds": 3.27,
+   "test_auc_pr": 0.3576,
+   "iterations": 15,
+   "speed-up vs 1": 1.13
+  },
+  {
+   "partitions": 4,
+   "train_seconds": 2.9,
+   "test_auc_pr": 0.3576,
+   "iterations": 15,
+   "speed-up vs 1": 1.28
+  },
+  {
+   "partitions": 8,
+   "train_seconds": 5.4,
+   "test_auc_pr": 0.3576,
+   "iterations": 15,
+   "speed-up vs 1": 0.69
+  },
+  {
+   "partitions": 16,
+   "train_seconds": 4.46,
+   "test_auc_pr": 0.3576,
+   "iterations": 15,
+   "speed-up vs 1": 0.83
+  }
+ ],
+ "cache_effect_s": {
+  "no_cache": 5.96,
+  "cache": 3.16
+ },
+ "scheduling_s": {
+  "sequential": 3.28,
+  "concurrent_fair": 5.35
+ },
+ "fifo_vs_fair_finish_s": {
+  "FIFO: one shared pool": {
+   "job_stats": 3.26,
+   "long_report": 5.25,
+   "education_stats": 5.33,
+   "outlier_caps": 5.65,
+   "average of the 3 short tasks": 4.75
+  },
+  "FAIR: pool per task": {
+   "job_stats": 1.38,
+   "long_report": 4.75,
+   "education_stats": 1.3,
+   "outlier_caps": 2.88,
+   "average of the 3 short tasks": 1.85
+  }
+ }
+}

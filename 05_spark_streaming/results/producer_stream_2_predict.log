@@ -1,0 +1,34 @@
+Generated 31 chunks from 4521 rows (180 late: 94 by 10 s, 86 by 40 s)
+Stream starts at 07:51:20
+07:51:25  sent chunk 000  rows=   8  late=  0  simulated month=jan
+07:51:30  sent chunk 001  rows= 136  late=  0  simulated month=jan
+07:51:35  sent chunk 002  rows= 193  late=  0  simulated month=feb
+07:51:40  sent chunk 003  rows=  24  late=  2  simulated month=feb
+07:51:45  sent chunk 004  rows=  34  late=  3  simulated month=mar
+07:51:50  sent chunk 005  rows=  16  late=  0  simulated month=mar
+07:51:55  sent chunk 006  rows=  98  late=  0  simulated month=apr
+07:52:00  sent chunk 007  rows= 182  late=  0  simulated month=apr
+07:52:05  sent chunk 008  rows= 822  late=  2  simulated month=may
+07:52:10  sent chunk 009  rows= 515  late=  7  simulated month=may
+07:52:15  sent chunk 010  rows= 355  late= 24  simulated month=jun
+07:52:20  sent chunk 011  rows= 208  late= 18  simulated month=jun
+07:52:25  sent chunk 012  rows= 294  late=  4  simulated month=jul
+07:52:30  sent chunk 013  rows= 393  late=  2  simulated month=jul
+07:52:35  sent chunk 014  rows= 304  late=  5  simulated month=aug
+07:52:40  sent chunk 015  rows= 326  late= 15  simulated month=aug
+07:52:45  sent chunk 016  rows=  66  late= 31  simulated month=sep
+07:52:50  sent chunk 017  rows=  33  late= 16  simulated month=sep
+07:52:55  sent chunk 018  rows=  36  late=  5  simulated month=oct
+07:53:00  sent chunk 019  rows=  45  late=  1  simulated month=oct
+07:53:05  sent chunk 020  rows=  33  late=  5  simulated month=nov
+07:53:10  sent chunk 021  rows= 349  late=  8  simulated month=nov
+07:53:15  sent chunk 022  rows=  13  late=  3  simulated month=dec
+07:53:20  sent chunk 023  rows=  23  late= 14  simulated month=dec
+07:53:25  sent chunk 024  rows=   0  late=  0  simulated month=(late tail)
+07:53:30  sent chunk 025  rows=   0  late=  0  simulated month=(late tail)
+07:53:35  sent chunk 026  rows=   1  late=  1  simulated month=(late tail)
+07:53:40  sent chunk 027  rows=   2  late=  2  simulated month=(late tail)
+07:53:45  sent chunk 028  rows=   0  late=  0  simulated month=(late tail)
+07:53:50  sent chunk 029  rows=  11  late= 11  simulated month=(late tail)
+07:53:55  sent chunk 030  rows=   1  late=  1  simulated month=(late tail)
+Producer finished: _DONE marker written

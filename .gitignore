@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Spark / Hive local artefacts
+metastore_db/
+derby.log
+spark-warehouse/
+checkpoints/
+*.crc
+
+# Intermediate assets for the submission documents (already embedded in the .docx files)
+docs/submission/img/
+docs/submission/outline.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

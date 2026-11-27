@@ -1,0 +1,12 @@
+txn_id,event_offset_s,is_late,late_by_s,age,job,marital,education,default,balance,housing,loan,contact,day,month,duration,campaign,pdays,previous,poutcome,y
+T00404,106.097,1,40,48,retired,married,primary,yes,-285,no,yes,cellular,19,nov,157,1,-1,0,unknown,no
+T01820,105.513,1,40,33,technician,divorced,secondary,yes,10,yes,yes,cellular,18,nov,167,5,-1,0,unknown,no
+T03835,106.097,1,40,36,self-employed,married,secondary,no,189,yes,no,cellular,19,nov,136,1,120,1,failure,no
+T01583,106.147,1,40,46,blue-collar,married,primary,no,2558,yes,no,telephone,20,nov,107,1,167,1,other,no
+T00697,105.697,1,40,41,self-employed,married,tertiary,no,6000,yes,no,cellular,18,nov,265,1,-1,0,unknown,no
+T03389,106.72,1,40,49,services,married,secondary,no,66,yes,yes,cellular,21,nov,59,4,-1,0,unknown,no
+T02097,105.538,1,40,58,management,married,tertiary,no,9339,yes,no,telephone,18,nov,52,3,172,3,other,no
+T00853,105.506,1,40,36,management,married,secondary,no,-148,no,no,cellular,18,nov,144,2,-1,0,unknown,no
+T02038,106.513,1,40,30,management,married,tertiary,no,1942,yes,yes,cellular,21,nov,436,2,178,3,other,yes
+T03290,105.441,1,40,58,management,married,tertiary,no,16264,no,no,telephone,17,nov,215,3,-1,0,unknown,no
+T03378,109.531,1,40,45,admin.,married,unknown,no,2033,no,no,cellular,30,nov,123,1,186,4,failure,no

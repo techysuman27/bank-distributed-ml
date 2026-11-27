@@ -1,0 +1,86 @@
+your 131072x1 screen size is bogus. expect trouble
+USE banking_data
+SELECT ROUND(CORR(age, balance), 4) AS corr_age_balance
+FROM client_info
+corr_age_balance
+0.0838
+WITH monthly AS (
+    SELECT month,
+           CASE month WHEN 'jan' THEN 1  WHEN 'feb' THEN 2  WHEN 'mar' THEN 3
+                      WHEN 'apr' THEN 4  WHEN 'may' THEN 5  WHEN 'jun' THEN 6
+                      WHEN 'jul' THEN 7  WHEN 'aug' THEN 8  WHEN 'sep' THEN 9
+                      WHEN 'oct' THEN 10 WHEN 'nov' THEN 11 WHEN 'dec' THEN 12
+           END                                      AS month_num,
+           COUNT(*)                                 AS contacts,
+           ROUND(100 * AVG(IF(y = 'yes', 1, 0)), 2) AS success_rate_pct
+    FROM client_info
+    GROUP BY month
+)
+SELECT month_num,
+       month,
+       contacts,
+       contacts - LAG(contacts) OVER (ORDER BY month_num)  AS change_vs_prev_month,
+       ROUND(100 * contacts / SUM(contacts) OVER (), 1)    AS share_of_all_contacts_pct,
+       success_rate_pct
+FROM monthly
+ORDER BY month_num
+month_num	month	contacts	change_vs_prev_month	share_of_all_contacts_pct	success_rate_pct
+1	jan	148	NULL	3.3	10.81
+2	feb	222	74	4.9	17.12
+3	mar	49	-173	1.1	42.86
+4	apr	293	244	6.5	19.11
+5	may	1398	1105	30.9	6.65
+6	jun	531	-867	11.7	10.36
+7	jul	706	175	15.6	8.64
+8	aug	633	-73	14.0	12.48
+9	sep	52	-581	1.2	32.69
+10	oct	80	28	1.8	46.25
+11	nov	389	309	8.6	10.03
+12	dec	20	-369	0.4	45.0
+WITH stats AS (
+    SELECT education,
+           AVG(balance)        AS mu,
+           STDDEV_POP(balance) AS sd
+    FROM client_info
+    GROUP BY education
+)
+SELECT c.education,
+       COUNT(*)                                            AS clients,
+       ROUND(s.mu, 0)                                      AS mean_balance,
+       ROUND(PERCENTILE(c.balance, 0.5), 0)                AS median_balance,
+       ROUND(s.sd, 0)                                      AS std_balance,
+       MIN(c.balance)                                      AS min_balance,
+       MAX(c.balance)                                      AS max_balance,
+       SUM(IF(ABS(c.balance - s.mu) > 3 * s.sd, 1, 0))     AS outliers_over_3sd,
+       SUM(IF(c.balance < 0, 1, 0))                        AS negative_balances
+FROM client_info c
+JOIN stats s ON c.education = s.education
+GROUP BY c.education, s.mu, s.sd
+ORDER BY mean_balance DESC
+c.education	clients	mean_balance	median_balance	std_balance	min_balance	max_balance	outliers_over_3sd	negative_balances
+tertiary	1350	1775.0	584.0	3459.0	-3313	42045	35	71
+unknown	187	1701.0	574.0	2973.0	-715	21244	4	10
+primary	678	1412.0	405.0	3711.0	-966	71188	6	57
+secondary	2306	1197.0	386.0	2419.0	-2082	26452	53	228
+WITH stats AS (
+    SELECT education, AVG(balance) AS mu, STDDEV_POP(balance) AS sd
+    FROM client_info
+    GROUP BY education
+)
+SELECT c.education, c.job, c.age, c.balance,
+       ROUND((c.balance - s.mu) / s.sd, 2) AS z_score
+FROM client_info c
+JOIN stats s ON c.education = s.education
+ORDER BY z_score DESC
+LIMIT 10
+c.education	c.job	c.age	c.balance	z_score
+primary	retired	60	71188	18.8
+tertiary	entrepreneur	42	42045	11.64
+secondary	retired	75	26452	10.44
+secondary	services	50	26394	10.42
+secondary	services	56	22196	8.68
+secondary	admin.	29	22171	8.67
+secondary	admin.	41	21515	8.4
+secondary	entrepreneur	37	20453	7.96
+tertiary	technician	43	27733	7.5
+secondary	retired	68	19317	7.49

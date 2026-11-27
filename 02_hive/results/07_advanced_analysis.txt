@@ -1,0 +1,24 @@
+your 131072x1 screen size is bogus. expect trouble
+USE banking_data
+SELECT poutcome,
+       COUNT(*)                                   AS clients,
+       SUM(IF(y = 'yes', 1, 0))                   AS subscribed,
+       ROUND(100 * AVG(IF(y = 'yes', 1, 0)), 2)   AS subscription_rate_pct
+FROM client_info
+GROUP BY poutcome
+ORDER BY subscription_rate_pct DESC
+poutcome	clients	subscribed	subscription_rate_pct
+success	129	83	64.34
+other	197	38	19.29
+failure	490	63	12.86
+unknown	3705	337	9.1
+SELECT y                                        AS subscribed,
+       COUNT(*)                                 AS clients,
+       ROUND(AVG(duration), 1)                  AS avg_duration_sec,
+       ROUND(PERCENTILE(duration, 0.5), 0)      AS median_duration_sec,
+       ROUND(AVG(duration) / 60, 2)             AS avg_duration_min
+FROM client_info
+GROUP BY y
+subscribed	clients	avg_duration_sec	median_duration_sec	avg_duration_min
+no	4000	226.3	167.0	3.77
+yes	521	552.7	442.0	9.21

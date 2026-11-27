@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6250d6"/>
+    </marker>
+    <style>
+      .title { font-size: 22px; font-weight: 700; fill: #0b0b0b; }
+      .subtitle { font-size: 13px; fill: #52514e; }
+      .lane { font-size: 12px; font-weight: 700; fill: #8a8984; letter-spacing: 1.5px; }
+      .h { font-size: 15px; font-weight: 700; fill: #0b0b0b; }
+      .t { font-size: 12.5px; fill: #33322f; }
+      .s { font-size: 11.5px; fill: #6b6a66; }
+      .tag { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+      .edge { font-size: 11px; fill: #52514e; font-style: italic; }
+      .mono { font-family: Consolas, Menlo, monospace; font-size: 11.5px; fill: #33322f; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="720" fill="#fcfcfb"/>
+  <text x="30" y="40" class="title">Bank Distributed ML: system architecture</text>
+  <text x="30" y="62" class="subtitle">One dataset, one pipeline: store → query → analyse → predict → act in real time, on a single-node Hadoop/Spark cluster</text>
+
+  <!-- ===================== LANE A: BATCH ===================== -->
+  <text x="30" y="98" class="lane">BATCH PATH</text>
+
+  <!-- Source -->
+  <rect x="30" y="110" width="170" height="200" rx="10" fill="#ffffff" stroke="#c9c8c2" stroke-width="1.5"/>
+  <text x="46" y="138" class="h">Source</text>
+  <text x="46" y="164" class="mono">bank.csv</text>
+  <text x="46" y="184" class="t">4,521 clients</text>
+  <text x="46" y="202" class="t">17 columns</text>
+  <text x="46" y="220" class="t">target y: subscribed?</text>
+  <text x="46" y="250" class="s">UCI Bank Marketing</text>
+  <text x="46" y="266" class="s">(10% sample)</text>
+
+  <!-- HDFS -->
+  <rect x="240" y="110" width="210" height="200" rx="10" fill="#eaf2fc" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="256" y="138" class="h">HDFS: storage</text>
+  <text x="256" y="160" class="s">NameNode (metadata) + DataNode</text>
+  <rect x="254" y="172" width="182" height="26" rx="5" fill="#ffffff" stroke="#9ec5f4"/>
+  <text x="264" y="190" class="mono">/data/bank/raw</text>
+  <rect x="254" y="204" width="182" height="26" rx="5" fill="#ffffff" stroke="#9ec5f4"/>
+  <text x="264" y="222" class="mono">/user/hive/warehouse</text>
+  <rect x="254" y="236" width="182" height="26" rx="5" fill="#ffffff" stroke="#9ec5f4"/>
+  <text x="264" y="254" class="mono">/models/…_model</text>
+  <text x="256" y="292" class="s">hdfs://localhost:9000</text>
+
+  <!-- Batch: MapReduce + Hive -->
+  <rect x="490" y="110" width="230" height="200" rx="10" fill="#fdf0e9" stroke="#eb6834" stroke-width="1.5"/>
+  <text x="506" y="138" class="h">Batch processing</text>
+  <rect x="504" y="150" width="202" height="68" rx="6" fill="#ffffff" stroke="#f3b49a"/>
+  <rect x="514" y="160" width="46" height="18" rx="9" fill="#eb6834"/><text x="524" y="173" class="tag">Part 1</text>
+  <text x="568" y="174" class="t" font-weight="700">MapReduce</text>
+  <text x="514" y="196" class="s">5 Python jobs via</text>
+  <text x="514" y="211" class="s">Hadoop Streaming</text>
+  <rect x="504" y="226" width="202" height="70" rx="6" fill="#ffffff" stroke="#f3b49a"/>
+  <rect x="514" y="236" width="46" height="18" rx="9" fill="#eb6834"/><text x="524" y="249" class="tag">Part 1</text>
+  <text x="568" y="250" class="t" font-weight="700">Hive (SQL)</text>
+  <text x="514" y="272" class="s">banking_data.client_info</text>
+  <text x="514" y="287" class="s">HiveQL compiled to MapReduce</text>
+
+  <!-- Spark batch -->
+  <rect x="760" y="110" width="490" height="200" rx="10" fill="#e8f6f0" stroke="#1baf7a" stroke-width="1.5"/>
+  <text x="776" y="138" class="h">Apache Spark: in-memory processing</text>
+  <rect x="774" y="150" width="190" height="146" rx="6" fill="#ffffff" stroke="#9ad9bf"/>
+  <rect x="784" y="160" width="46" height="18" rx="9" fill="#1baf7a"/><text x="794" y="173" class="tag">Part 2</text>
+  <text x="838" y="174" class="t" font-weight="700">EDA</text>
+  <text x="784" y="198" class="s">DataFrames · cache()</text>
+  <text x="784" y="214" class="s">UDF vs built-in when()</text>
+  <text x="784" y="230" class="s">Spark SQL temp views</text>
+  <text x="784" y="246" class="s">explain(): physical plan</text>
+  <text x="784" y="276" class="s">→ insights decide</text>
+  <text x="784" y="291" class="s">   model features</text>
+
+  <rect x="1004" y="150" width="232" height="146" rx="6" fill="#ffffff" stroke="#9ad9bf"/>
+  <rect x="1014" y="160" width="46" height="18" rx="9" fill="#1baf7a"/><text x="1024" y="173" class="tag">Part 3</text>
+  <text x="1068" y="174" class="t" font-weight="700">Spark ML Pipeline</text>
+  <text x="1014" y="198" class="s">SQLTransformer (caps, flags)</text>
+  <text x="1014" y="214" class="s">StringIndexer → OneHotEncoder</text>
+  <text x="1014" y="230" class="s">VectorAssembler (60 features)</text>
+  <text x="1014" y="246" class="s">Random Forest + CrossValidator</text>
+  <text x="1014" y="276" class="s">AUC-PR 0.356 (3× random)</text>
+  <text x="1014" y="291" class="s">saved as one PipelineModel</text>
+
+  <!-- batch arrows -->
+  <line x1="200" y1="210" x2="236" y2="210" stroke="#52514e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="203" y="200" class="edge">put</text>
+  <line x1="450" y1="210" x2="486" y2="210" stroke="#52514e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 345 110 L 345 88 L 860 88 L 860 106" fill="none" stroke="#52514e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="560" y="83" class="edge">Spark reads hdfs:// directly</text>
+  <line x1="964" y1="223" x2="1000" y2="223" stroke="#52514e" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- ===================== LANE B: REAL-TIME ===================== -->
+  <text x="30" y="368" class="lane">REAL-TIME PATH</text>
+
+  <rect x="30" y="380" width="170" height="160" rx="10" fill="#ffffff" stroke="#c9c8c2" stroke-width="1.5"/>
+  <text x="46" y="408" class="h">producer.py</text>
+  <text x="46" y="432" class="t">replays bank.csv</text>
+  <text x="46" y="450" class="t">1 month = 10 s</text>
+  <text x="46" y="468" class="t">a file every 5 s</text>
+  <text x="46" y="486" class="t">4% late, shuffled</text>
+  <text x="46" y="516" class="s">31 chunk files</text>
+
+  <rect x="240" y="380" width="210" height="160" rx="10" fill="#f1eefc" stroke="#6250d6" stroke-width="1.5"/>
+  <text x="256" y="408" class="h">Landing folder</text>
+  <text x="256" y="432" class="mono">stream/landing/*.csv</text>
+  <text x="256" y="456" class="t">atomic rename:</text>
+  <text x="256" y="474" class="t">no half-written files</text>
+  <text x="256" y="508" class="s">in production: Kafka</text>
+  <text x="256" y="524" class="s">(same Spark code)</text>
+
+  <rect x="490" y="380" width="760" height="160" rx="10" fill="#f1eefc" stroke="#6250d6" stroke-width="1.5"/>
+  <text x="506" y="408" class="h">Spark Structured Streaming: micro-batch every 5 s, checkpointed</text>
+  <rect x="504" y="420" width="46" height="18" rx="9" fill="#6250d6"/><text x="514" y="433" class="tag">Part 4</text>
+
+  <rect x="504" y="446" width="176" height="80" rx="6" fill="#ffffff" stroke="#c3bbf1"/>
+  <text x="514" y="468" class="t" font-weight="700">Q1 Live aggregates</text>
+  <text x="514" y="488" class="s">avg balance/duration</text>
+  <text x="514" y="504" class="s">per job · complete mode</text>
+
+  <rect x="690" y="446" width="176" height="80" rx="6" fill="#ffffff" stroke="#c3bbf1"/>
+  <text x="700" y="468" class="t" font-weight="700">Q2 Live predictions</text>
+  <text x="700" y="488" class="s">every client scored</text>
+  <text x="700" y="504" class="s">append · foreachBatch</text>
+
+  <rect x="876" y="446" width="176" height="80" rx="6" fill="#ffffff" stroke="#c3bbf1"/>
+  <text x="886" y="468" class="t" font-weight="700">Q3 Event-time windows</text>
+  <text x="886" y="488" class="s">10 s and 1 min</text>
+  <text x="886" y="504" class="s">count · avg balance</text>
+
+  <rect x="1062" y="446" width="176" height="80" rx="6" fill="#ffffff" stroke="#c3bbf1"/>
+  <text x="1072" y="468" class="t" font-weight="700">Q4 Watermark 20 s</text>
+  <text x="1072" y="488" class="s">late data handled</text>
+  <text x="1072" y="504" class="s">bounded state · update</text>
+
+  <!-- real-time arrows -->
+  <line x1="200" y1="460" x2="236" y2="460" stroke="#52514e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="450" y1="460" x2="486" y2="460" stroke="#52514e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <!-- model hand-off: Spark ML → Q2 -->
+  <path d="M 1120 296 L 1120 340 L 778 340 L 778 442" fill="none" stroke="#6250d6" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrowPurple)"/>
+  <text x="792" y="360" class="edge" fill="#6250d6">PipelineModel.load(): saved model + identical preprocessing, so no training/serving skew</text>
+
+  <!-- ===================== LANE C: EXECUTION ===================== -->
+  <text x="30" y="590" class="lane">EXECUTION AND RESOURCES</text>
+  <rect x="30" y="602" width="1220" height="84" rx="10" fill="#f3f2ef" stroke="#9a9893" stroke-width="1.5"/>
+
+  <rect x="44" y="614" width="300" height="60" rx="6" fill="#ffffff" stroke="#d0cfca"/>
+  <text x="56" y="638" class="t" font-weight="700">YARN</text>
+  <text x="56" y="658" class="s">ResourceManager + NodeManager (MapReduce, Hive)</text>
+
+  <rect x="356" y="614" width="300" height="60" rx="6" fill="#ffffff" stroke="#d0cfca"/>
+  <text x="368" y="638" class="t" font-weight="700">Spark local[4]</text>
+  <text x="368" y="658" class="s">partitions → tasks → 4 cores → combine</text>
+
+  <rect x="668" y="614" width="568" height="60" rx="6" fill="#ffffff" stroke="#d0cfca"/>
+  <rect x="680" y="624" width="46" height="18" rx="9" fill="#52514e"/><text x="690" y="637" class="tag">Part 5</text>
+  <text x="734" y="638" class="t" font-weight="700">Data parallelism</text>
+  <text x="680" y="660" class="s">partition strategies · training on 1–16 partitions · psutil + Spark REST monitoring · FAIR scheduler</text>
+
+  <text x="30" y="708" class="s">Ubuntu 24.04 on WSL2 · Java 8 · Hadoop 3.3.6 · Hive 3.1.3 (Derby metastore) · Spark / PySpark 3.5.3 · single-node "pseudo-distributed" cluster</text>
+</svg>

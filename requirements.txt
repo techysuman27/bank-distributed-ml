@@ -1,0 +1,11 @@
+pyspark==3.5.3
+# PySpark 3.5 still imports distutils, removed in Python 3.12; setuptools provides it
+setuptools
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+psutil
+jupyterlab
+ipykernel
+nbconvert

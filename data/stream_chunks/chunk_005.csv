@@ -1,0 +1,17 @@
+txn_id,event_offset_s,is_late,late_by_s,age,job,marital,education,default,balance,housing,loan,contact,day,month,duration,campaign,pdays,previous,poutcome,y
+T01867,25.588,0,0,86,retired,married,secondary,no,1503,no,no,telephone,18,mar,165,3,101,1,other,no
+T00383,28.487,0,0,59,retired,married,tertiary,no,9676,no,no,telephone,27,mar,234,2,-1,0,unknown,yes
+T00570,25.106,0,0,28,student,single,secondary,no,459,no,no,cellular,16,mar,83,13,-1,0,unknown,no
+T01480,29.62,0,0,31,blue-collar,married,primary,no,620,no,no,cellular,30,mar,95,1,-1,0,unknown,no
+T03411,29.571,0,0,36,management,married,tertiary,no,9324,yes,no,cellular,30,mar,138,8,-1,0,unknown,no
+T01078,28.635,0,0,38,admin.,married,tertiary,no,1988,no,no,cellular,27,mar,164,2,130,2,failure,yes
+T01676,29.807,0,0,34,blue-collar,married,primary,no,1666,yes,no,unknown,31,mar,30,1,-1,0,unknown,no
+T00634,25.516,0,0,83,retired,married,secondary,no,0,no,no,cellular,18,mar,140,10,-1,0,unknown,no
+T04084,25.007,0,0,51,management,married,tertiary,no,1612,no,no,cellular,16,mar,384,1,182,5,failure,no
+T00798,27.721,0,0,58,management,married,secondary,no,111,no,no,telephone,24,mar,58,2,-1,0,unknown,no
+T02923,29.425,0,0,26,admin.,married,tertiary,no,2855,no,no,cellular,30,mar,52,3,-1,0,unknown,no
+T01705,26.827,0,0,35,management,single,tertiary,no,5958,yes,no,cellular,22,mar,215,1,-1,0,unknown,yes
+T02078,25.208,0,0,30,management,single,tertiary,no,201,yes,no,cellular,17,mar,325,2,-1,0,unknown,yes
+T03547,29.4,0,0,30,management,single,tertiary,no,6495,no,no,cellular,30,mar,78,3,-1,0,unknown,no
+T01941,28.519,0,0,27,student,single,secondary,no,213,no,no,cellular,27,mar,378,1,-1,0,unknown,yes
+T01906,25.711,0,0,46,management,married,tertiary,no,273,yes,no,cellular,18,mar,910,2,184,4,success,yes

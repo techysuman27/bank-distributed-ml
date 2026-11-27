@@ -1,0 +1,1269 @@
+[
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:51:03.102Z",
+  "batchId": 0,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "latestOffset": 9,
+   "triggerExecution": 25
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": null,
+    "endOffset": null,
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:51:15.001Z",
+  "batchId": 0,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "latestOffset": 7,
+   "triggerExecution": 10
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": null,
+    "endOffset": null,
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:51:30.001Z",
+  "batchId": 0,
+  "numInputRows": 8,
+  "inputRowsPerSecond": 1.6,
+  "processedRowsPerSecond": 2.7369141293191928,
+  "durationMs": {
+   "addBatch": 2009,
+   "commitOffsets": 47,
+   "getBatch": 58,
+   "latestOffset": 96,
+   "queryPlanning": 620,
+   "triggerExecution": 2923,
+   "walCommit": 75
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": null,
+    "endOffset": {
+     "logOffset": 0
+    },
+    "latestOffset": null,
+    "numInputRows": 8,
+    "inputRowsPerSecond": 1.6,
+    "processedRowsPerSecond": 2.7369141293191928
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:51:35.001Z",
+  "batchId": 1,
+  "numInputRows": 136,
+  "inputRowsPerSecond": 27.2,
+  "processedRowsPerSecond": 147.98694232861806,
+  "durationMs": {
+   "addBatch": 677,
+   "commitOffsets": 40,
+   "getBatch": 14,
+   "latestOffset": 54,
+   "queryPlanning": 89,
+   "triggerExecution": 919,
+   "walCommit": 39
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 0
+    },
+    "endOffset": {
+     "logOffset": 1
+    },
+    "latestOffset": null,
+    "numInputRows": 136,
+    "inputRowsPerSecond": 27.2,
+    "processedRowsPerSecond": 147.98694232861806
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:51:40.001Z",
+  "batchId": 2,
+  "numInputRows": 193,
+  "inputRowsPerSecond": 38.6,
+  "processedRowsPerSecond": 233.65617433414045,
+  "durationMs": {
+   "addBatch": 601,
+   "commitOffsets": 39,
+   "getBatch": 14,
+   "latestOffset": 40,
+   "queryPlanning": 75,
+   "triggerExecution": 826,
+   "walCommit": 53
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 1
+    },
+    "endOffset": {
+     "logOffset": 2
+    },
+    "latestOffset": null,
+    "numInputRows": 193,
+    "inputRowsPerSecond": 38.6,
+    "processedRowsPerSecond": 233.65617433414045
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:51:45.000Z",
+  "batchId": 3,
+  "numInputRows": 24,
+  "inputRowsPerSecond": 4.800960192038408,
+  "processedRowsPerSecond": 37.441497659906396,
+  "durationMs": {
+   "addBatch": 443,
+   "commitOffsets": 32,
+   "getBatch": 13,
+   "latestOffset": 42,
+   "queryPlanning": 60,
+   "triggerExecution": 641,
+   "walCommit": 44
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 2
+    },
+    "endOffset": {
+     "logOffset": 3
+    },
+    "latestOffset": null,
+    "numInputRows": 24,
+    "inputRowsPerSecond": 4.800960192038408,
+    "processedRowsPerSecond": 37.441497659906396
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:51:50.000Z",
+  "batchId": 4,
+  "numInputRows": 34,
+  "inputRowsPerSecond": 6.8,
+  "processedRowsPerSecond": 61.371841155234655,
+  "durationMs": {
+   "addBatch": 364,
+   "commitOffsets": 40,
+   "getBatch": 13,
+   "latestOffset": 38,
+   "queryPlanning": 62,
+   "triggerExecution": 554,
+   "walCommit": 35
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 3
+    },
+    "endOffset": {
+     "logOffset": 4
+    },
+    "latestOffset": null,
+    "numInputRows": 34,
+    "inputRowsPerSecond": 6.8,
+    "processedRowsPerSecond": 61.371841155234655
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:51:55.001Z",
+  "batchId": 5,
+  "numInputRows": 16,
+  "inputRowsPerSecond": 3.199360127974405,
+  "processedRowsPerSecond": 28.119507908611602,
+  "durationMs": {
+   "addBatch": 339,
+   "commitOffsets": 75,
+   "getBatch": 12,
+   "latestOffset": 42,
+   "queryPlanning": 57,
+   "triggerExecution": 569,
+   "walCommit": 39
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 4
+    },
+    "endOffset": {
+     "logOffset": 5
+    },
+    "latestOffset": null,
+    "numInputRows": 16,
+    "inputRowsPerSecond": 3.199360127974405,
+    "processedRowsPerSecond": 28.119507908611602
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:00.001Z",
+  "batchId": 6,
+  "numInputRows": 98,
+  "inputRowsPerSecond": 19.6,
+  "processedRowsPerSecond": 158.8330632090762,
+  "durationMs": {
+   "addBatch": 407,
+   "commitOffsets": 39,
+   "getBatch": 15,
+   "latestOffset": 53,
+   "queryPlanning": 61,
+   "triggerExecution": 617,
+   "walCommit": 39
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 5
+    },
+    "endOffset": {
+     "logOffset": 6
+    },
+    "latestOffset": null,
+    "numInputRows": 98,
+    "inputRowsPerSecond": 19.6,
+    "processedRowsPerSecond": 158.8330632090762
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:05.000Z",
+  "batchId": 7,
+  "numInputRows": 182,
+  "inputRowsPerSecond": 36.40728145629126,
+  "processedRowsPerSecond": 287.51974723538706,
+  "durationMs": {
+   "addBatch": 449,
+   "commitOffsets": 40,
+   "getBatch": 11,
+   "latestOffset": 43,
+   "queryPlanning": 51,
+   "triggerExecution": 632,
+   "walCommit": 34
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 6
+    },
+    "endOffset": {
+     "logOffset": 7
+    },
+    "latestOffset": null,
+    "numInputRows": 182,
+    "inputRowsPerSecond": 36.40728145629126,
+    "processedRowsPerSecond": 287.51974723538706
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:10.000Z",
+  "batchId": 8,
+  "numInputRows": 822,
+  "inputRowsPerSecond": 164.4,
+  "processedRowsPerSecond": 1043.1472081218274,
+  "durationMs": {
+   "addBatch": 608,
+   "commitOffsets": 34,
+   "getBatch": 11,
+   "latestOffset": 46,
+   "queryPlanning": 51,
+   "triggerExecution": 788,
+   "walCommit": 35
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 7
+    },
+    "endOffset": {
+     "logOffset": 8
+    },
+    "latestOffset": null,
+    "numInputRows": 822,
+    "inputRowsPerSecond": 164.4,
+    "processedRowsPerSecond": 1043.1472081218274
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:15.001Z",
+  "batchId": 9,
+  "numInputRows": 515,
+  "inputRowsPerSecond": 102.97940411917615,
+  "processedRowsPerSecond": 732.574679943101,
+  "durationMs": {
+   "addBatch": 505,
+   "commitOffsets": 34,
+   "getBatch": 12,
+   "latestOffset": 59,
+   "queryPlanning": 48,
+   "triggerExecution": 703,
+   "walCommit": 43
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 8
+    },
+    "endOffset": {
+     "logOffset": 9
+    },
+    "latestOffset": null,
+    "numInputRows": 515,
+    "inputRowsPerSecond": 102.97940411917615,
+    "processedRowsPerSecond": 732.574679943101
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:20.001Z",
+  "batchId": 10,
+  "numInputRows": 355,
+  "inputRowsPerSecond": 71.0,
+  "processedRowsPerSecond": 651.3761467889908,
+  "durationMs": {
+   "addBatch": 365,
+   "commitOffsets": 54,
+   "getBatch": 8,
+   "latestOffset": 40,
+   "queryPlanning": 41,
+   "triggerExecution": 545,
+   "walCommit": 34
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 9
+    },
+    "endOffset": {
+     "logOffset": 10
+    },
+    "latestOffset": null,
+    "numInputRows": 355,
+    "inputRowsPerSecond": 71.0,
+    "processedRowsPerSecond": 651.3761467889908
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:25.001Z",
+  "batchId": 11,
+  "numInputRows": 208,
+  "inputRowsPerSecond": 41.6,
+  "processedRowsPerSecond": 464.2857142857143,
+  "durationMs": {
+   "addBatch": 284,
+   "commitOffsets": 37,
+   "getBatch": 9,
+   "latestOffset": 42,
+   "queryPlanning": 40,
+   "triggerExecution": 448,
+   "walCommit": 34
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 10
+    },
+    "endOffset": {
+     "logOffset": 11
+    },
+    "latestOffset": null,
+    "numInputRows": 208,
+    "inputRowsPerSecond": 41.6,
+    "processedRowsPerSecond": 464.2857142857143
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:30.001Z",
+  "batchId": 12,
+  "numInputRows": 294,
+  "inputRowsPerSecond": 58.8,
+  "processedRowsPerSecond": 483.5526315789474,
+  "durationMs": {
+   "addBatch": 434,
+   "commitOffsets": 34,
+   "getBatch": 13,
+   "latestOffset": 51,
+   "queryPlanning": 39,
+   "triggerExecution": 608,
+   "walCommit": 34
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 11
+    },
+    "endOffset": {
+     "logOffset": 12
+    },
+    "latestOffset": null,
+    "numInputRows": 294,
+    "inputRowsPerSecond": 58.8,
+    "processedRowsPerSecond": 483.5526315789474
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:35.001Z",
+  "batchId": 13,
+  "numInputRows": 393,
+  "inputRowsPerSecond": 78.6,
+  "processedRowsPerSecond": 684.6689895470383,
+  "durationMs": {
+   "addBatch": 412,
+   "commitOffsets": 38,
+   "getBatch": 8,
+   "latestOffset": 38,
+   "queryPlanning": 42,
+   "triggerExecution": 574,
+   "walCommit": 31
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 12
+    },
+    "endOffset": {
+     "logOffset": 13
+    },
+    "latestOffset": null,
+    "numInputRows": 393,
+    "inputRowsPerSecond": 78.6,
+    "processedRowsPerSecond": 684.6689895470383
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:40.000Z",
+  "batchId": 14,
+  "numInputRows": 304,
+  "inputRowsPerSecond": 60.8121624324865,
+  "processedRowsPerSecond": 652.3605150214592,
+  "durationMs": {
+   "addBatch": 307,
+   "commitOffsets": 32,
+   "getBatch": 9,
+   "latestOffset": 39,
+   "queryPlanning": 41,
+   "triggerExecution": 466,
+   "walCommit": 34
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 13
+    },
+    "endOffset": {
+     "logOffset": 14
+    },
+    "latestOffset": null,
+    "numInputRows": 304,
+    "inputRowsPerSecond": 60.8121624324865,
+    "processedRowsPerSecond": 652.3605150214592
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:45.000Z",
+  "batchId": 15,
+  "numInputRows": 326,
+  "inputRowsPerSecond": 65.2,
+  "processedRowsPerSecond": 722.8381374722838,
+  "durationMs": {
+   "addBatch": 286,
+   "commitOffsets": 41,
+   "getBatch": 8,
+   "latestOffset": 44,
+   "queryPlanning": 33,
+   "triggerExecution": 451,
+   "walCommit": 36
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 14
+    },
+    "endOffset": {
+     "logOffset": 15
+    },
+    "latestOffset": null,
+    "numInputRows": 326,
+    "inputRowsPerSecond": 65.2,
+    "processedRowsPerSecond": 722.8381374722838
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:50.000Z",
+  "batchId": 16,
+  "numInputRows": 66,
+  "inputRowsPerSecond": 13.2,
+  "processedRowsPerSecond": 154.56674473067915,
+  "durationMs": {
+   "addBatch": 258,
+   "commitOffsets": 33,
+   "getBatch": 10,
+   "latestOffset": 52,
+   "queryPlanning": 38,
+   "triggerExecution": 427,
+   "walCommit": 33
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 15
+    },
+    "endOffset": {
+     "logOffset": 16
+    },
+    "latestOffset": null,
+    "numInputRows": 66,
+    "inputRowsPerSecond": 13.2,
+    "processedRowsPerSecond": 154.56674473067915
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:52:55.001Z",
+  "batchId": 17,
+  "numInputRows": 33,
+  "inputRowsPerSecond": 6.59868026394721,
+  "processedRowsPerSecond": 81.68316831683168,
+  "durationMs": {
+   "addBatch": 245,
+   "commitOffsets": 33,
+   "getBatch": 8,
+   "latestOffset": 51,
+   "queryPlanning": 32,
+   "triggerExecution": 404,
+   "walCommit": 31
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 16
+    },
+    "endOffset": {
+     "logOffset": 17
+    },
+    "latestOffset": null,
+    "numInputRows": 33,
+    "inputRowsPerSecond": 6.59868026394721,
+    "processedRowsPerSecond": 81.68316831683168
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:00.000Z",
+  "batchId": 18,
+  "numInputRows": 36,
+  "inputRowsPerSecond": 7.201440288057612,
+  "processedRowsPerSecond": 81.08108108108108,
+  "durationMs": {
+   "addBatch": 262,
+   "commitOffsets": 32,
+   "getBatch": 10,
+   "latestOffset": 60,
+   "queryPlanning": 41,
+   "triggerExecution": 444,
+   "walCommit": 37
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 17
+    },
+    "endOffset": {
+     "logOffset": 18
+    },
+    "latestOffset": null,
+    "numInputRows": 36,
+    "inputRowsPerSecond": 7.201440288057612,
+    "processedRowsPerSecond": 81.08108108108108
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:05.000Z",
+  "batchId": 19,
+  "numInputRows": 45,
+  "inputRowsPerSecond": 9.0,
+  "processedRowsPerSecond": 112.5,
+  "durationMs": {
+   "addBatch": 239,
+   "commitOffsets": 32,
+   "getBatch": 7,
+   "latestOffset": 50,
+   "queryPlanning": 36,
+   "triggerExecution": 399,
+   "walCommit": 32
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 18
+    },
+    "endOffset": {
+     "logOffset": 19
+    },
+    "latestOffset": null,
+    "numInputRows": 45,
+    "inputRowsPerSecond": 9.0,
+    "processedRowsPerSecond": 112.5
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:10.001Z",
+  "batchId": 20,
+  "numInputRows": 33,
+  "inputRowsPerSecond": 6.59868026394721,
+  "processedRowsPerSecond": 80.88235294117648,
+  "durationMs": {
+   "addBatch": 253,
+   "commitOffsets": 33,
+   "getBatch": 8,
+   "latestOffset": 38,
+   "queryPlanning": 43,
+   "triggerExecution": 408,
+   "walCommit": 31
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 19
+    },
+    "endOffset": {
+     "logOffset": 20
+    },
+    "latestOffset": null,
+    "numInputRows": 33,
+    "inputRowsPerSecond": 6.59868026394721,
+    "processedRowsPerSecond": 80.88235294117648
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:15.001Z",
+  "batchId": 21,
+  "numInputRows": 349,
+  "inputRowsPerSecond": 69.8,
+  "processedRowsPerSecond": 455.6135770234987,
+  "durationMs": {
+   "addBatch": 591,
+   "commitOffsets": 40,
+   "getBatch": 8,
+   "latestOffset": 51,
+   "queryPlanning": 35,
+   "triggerExecution": 766,
+   "walCommit": 39
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 20
+    },
+    "endOffset": {
+     "logOffset": 21
+    },
+    "latestOffset": null,
+    "numInputRows": 349,
+    "inputRowsPerSecond": 69.8,
+    "processedRowsPerSecond": 455.6135770234987
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:20.000Z",
+  "batchId": 22,
+  "numInputRows": 13,
+  "inputRowsPerSecond": 2.6005201040208044,
+  "processedRowsPerSecond": 23.21428571428571,
+  "durationMs": {
+   "addBatch": 356,
+   "commitOffsets": 36,
+   "getBatch": 13,
+   "latestOffset": 50,
+   "queryPlanning": 56,
+   "triggerExecution": 560,
+   "walCommit": 42
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 21
+    },
+    "endOffset": {
+     "logOffset": 22
+    },
+    "latestOffset": null,
+    "numInputRows": 13,
+    "inputRowsPerSecond": 2.6005201040208044,
+    "processedRowsPerSecond": 23.21428571428571
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:25.001Z",
+  "batchId": 23,
+  "numInputRows": 23,
+  "inputRowsPerSecond": 4.599080183963207,
+  "processedRowsPerSecond": 43.977055449330784,
+  "durationMs": {
+   "addBatch": 353,
+   "commitOffsets": 32,
+   "getBatch": 8,
+   "latestOffset": 46,
+   "queryPlanning": 46,
+   "triggerExecution": 523,
+   "walCommit": 36
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 22
+    },
+    "endOffset": {
+     "logOffset": 23
+    },
+    "latestOffset": null,
+    "numInputRows": 23,
+    "inputRowsPerSecond": 4.599080183963207,
+    "processedRowsPerSecond": 43.977055449330784
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:30.001Z",
+  "batchId": 24,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "addBatch": 195,
+   "commitOffsets": 33,
+   "getBatch": 8,
+   "latestOffset": 41,
+   "queryPlanning": 35,
+   "triggerExecution": 354,
+   "walCommit": 39
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 23
+    },
+    "endOffset": {
+     "logOffset": 24
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:35.000Z",
+  "batchId": 25,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "addBatch": 261,
+   "commitOffsets": 32,
+   "getBatch": 18,
+   "latestOffset": 49,
+   "queryPlanning": 34,
+   "triggerExecution": 430,
+   "walCommit": 34
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 24
+    },
+    "endOffset": {
+     "logOffset": 25
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:40.001Z",
+  "batchId": 26,
+  "numInputRows": 1,
+  "inputRowsPerSecond": 0.1999600079984003,
+  "processedRowsPerSecond": 2.0242914979757085,
+  "durationMs": {
+   "addBatch": 336,
+   "commitOffsets": 38,
+   "getBatch": 10,
+   "latestOffset": 47,
+   "queryPlanning": 28,
+   "triggerExecution": 494,
+   "walCommit": 33
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 25
+    },
+    "endOffset": {
+     "logOffset": 26
+    },
+    "latestOffset": null,
+    "numInputRows": 1,
+    "inputRowsPerSecond": 0.1999600079984003,
+    "processedRowsPerSecond": 2.0242914979757085
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:45.000Z",
+  "batchId": 27,
+  "numInputRows": 2,
+  "inputRowsPerSecond": 0.40008001600320064,
+  "processedRowsPerSecond": 5.154639175257731,
+  "durationMs": {
+   "addBatch": 244,
+   "commitOffsets": 31,
+   "getBatch": 6,
+   "latestOffset": 41,
+   "queryPlanning": 28,
+   "triggerExecution": 387,
+   "walCommit": 34
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 26
+    },
+    "endOffset": {
+     "logOffset": 27
+    },
+    "latestOffset": null,
+    "numInputRows": 2,
+    "inputRowsPerSecond": 0.40008001600320064,
+    "processedRowsPerSecond": 5.154639175257731
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:50.001Z",
+  "batchId": 28,
+  "numInputRows": 0,
+  "inputRowsPerSecond": 0.0,
+  "processedRowsPerSecond": 0.0,
+  "durationMs": {
+   "addBatch": 211,
+   "commitOffsets": 34,
+   "getBatch": 7,
+   "latestOffset": 42,
+   "queryPlanning": 29,
+   "triggerExecution": 357,
+   "walCommit": 32
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 27
+    },
+    "endOffset": {
+     "logOffset": 28
+    },
+    "latestOffset": null,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:53:55.000Z",
+  "batchId": 29,
+  "numInputRows": 11,
+  "inputRowsPerSecond": 2.200440088017604,
+  "processedRowsPerSecond": 28.132992327365727,
+  "durationMs": {
+   "addBatch": 223,
+   "commitOffsets": 32,
+   "getBatch": 8,
+   "latestOffset": 57,
+   "queryPlanning": 30,
+   "triggerExecution": 391,
+   "walCommit": 37
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 28
+    },
+    "endOffset": {
+     "logOffset": 29
+    },
+    "latestOffset": null,
+    "numInputRows": 11,
+    "inputRowsPerSecond": 2.200440088017604,
+    "processedRowsPerSecond": 28.132992327365727
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ },
+ {
+  "id": "2bf48497-f526-4449-84f3-cd91cca6e5be",
+  "runId": "ee9e9c1d-9fc3-4131-bd74-0bfe8e3cd819",
+  "name": "live_predictions",
+  "timestamp": "2026-11-27T07:54:00.001Z",
+  "batchId": 30,
+  "numInputRows": 1,
+  "inputRowsPerSecond": 0.1999600079984003,
+  "processedRowsPerSecond": 2.5839793281653747,
+  "durationMs": {
+   "addBatch": 221,
+   "commitOffsets": 36,
+   "getBatch": 8,
+   "latestOffset": 59,
+   "queryPlanning": 28,
+   "triggerExecution": 387,
+   "walCommit": 31
+  },
+  "stateOperators": [],
+  "sources": [
+   {
+    "description": "FileStreamSource[file:/home/dataw/bigdata/stream/landing]",
+    "startOffset": {
+     "logOffset": 29
+    },
+    "endOffset": {
+     "logOffset": 30
+    },
+    "latestOffset": null,
+    "numInputRows": 1,
+    "inputRowsPerSecond": 0.1999600079984003,
+    "processedRowsPerSecond": 2.5839793281653747
+   }
+  ],
+  "sink": {
+   "description": "ForeachBatchSink",
+   "numOutputRows": -1
+  }
+ }
+]

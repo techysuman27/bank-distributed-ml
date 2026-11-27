@@ -1,0 +1,2 @@
+txn_id,event_offset_s,is_late,late_by_s,age,job,marital,education,default,balance,housing,loan,contact,day,month,duration,campaign,pdays,previous,poutcome,y
+T02933,112.91,1,40,28,management,single,tertiary,no,1351,no,no,cellular,10,dec,267,1,-1,0,unknown,no

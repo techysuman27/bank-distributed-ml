@@ -1,0 +1,101 @@
+your 131072x1 screen size is bogus. expect trouble
+CREATE DATABASE IF NOT EXISTS banking_data
+COMMENT 'Bank marketing campaign data (capstone project)'
+USE banking_data
+DROP TABLE IF EXISTS client_info
+CREATE TABLE client_info (
+    age            INT     COMMENT 'Age of the client',
+    job            STRING  COMMENT 'Type of job',
+    marital        STRING  COMMENT 'Marital status',
+    education      STRING  COMMENT 'Education level',
+    credit_default STRING  COMMENT 'Has credit in default? (yes/no)',
+    balance        INT     COMMENT 'Average yearly account balance (EUR)',
+    housing        STRING  COMMENT 'Has housing loan? (yes/no)',
+    loan           STRING  COMMENT 'Has personal loan? (yes/no)',
+    contact        STRING  COMMENT 'Contact type: cellular/telephone/unknown',
+    day            INT     COMMENT 'Last contact day of month',
+    month          STRING  COMMENT 'Last contact month (jan..dec)',
+    duration       INT     COMMENT 'Last contact duration in seconds',
+    campaign       INT     COMMENT 'Contacts during this campaign',
+    pdays          INT     COMMENT 'Days since previous campaign contact (-1 = never)',
+    previous       INT     COMMENT 'Contacts before this campaign',
+    poutcome       STRING  COMMENT 'Outcome of previous campaign',
+    y              STRING  COMMENT 'TARGET: subscribed to a term deposit? (yes/no)'
+)
+COMMENT 'One row per client contacted in the campaign'
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+STORED AS TEXTFILE
+TBLPROPERTIES ('skip.header.line.count' = '1')
+LOAD DATA INPATH '/data/bank/staging/bank.csv'
+OVERWRITE INTO TABLE client_info
+DESCRIBE client_info
+col_name	data_type	comment
+age                 	int                 	Age of the client   
+job                 	string              	Type of job         
+marital             	string              	Marital status      
+education           	string              	Education level     
+credit_default      	string              	Has credit in default? (yes/no)
+balance             	int                 	Average yearly account balance (EUR)
+housing             	string              	Has housing loan? (yes/no)
+loan                	string              	Has personal loan? (yes/no)
+contact             	string              	Contact type: cellular/telephone/unknown
+day                 	int                 	Last contact day of month
+month               	string              	Last contact month (jan..dec)
+duration            	int                 	Last contact duration in seconds
+campaign            	int                 	Contacts during this campaign
+pdays               	int                 	Days since previous campaign contact (-1 = never)
+previous            	int                 	Contacts before this campaign
+poutcome            	string              	Outcome of previous campaign
+y                   	string              	TARGET: subscribed to a term deposit? (yes/no)
+DESCRIBE FORMATTED client_info
+col_name	data_type	comment
+# col_name            	data_type           	comment             
+age                 	int                 	Age of the client   
+job                 	string              	Type of job         
+marital             	string              	Marital status      
+education           	string              	Education level     
+credit_default      	string              	Has credit in default? (yes/no)
+balance             	int                 	Average yearly account balance (EUR)
+housing             	string              	Has housing loan? (yes/no)
+loan                	string              	Has personal loan? (yes/no)
+contact             	string              	Contact type: cellular/telephone/unknown
+day                 	int                 	Last contact day of month
+month               	string              	Last contact month (jan..dec)
+duration            	int                 	Last contact duration in seconds
+campaign            	int                 	Contacts during this campaign
+pdays               	int                 	Days since previous campaign contact (-1 = never)
+previous            	int                 	Contacts before this campaign
+poutcome            	string              	Outcome of previous campaign
+y                   	string              	TARGET: subscribed to a term deposit? (yes/no)
+	 	 
+# Detailed Table Information	 	 
+Database:           	banking_data        	 
+OwnerType:          	USER                	 
+Owner:              	dataw               	 
+CreateTime:         	Fri Nov 27 06:28:16 UTC 2026	 
+LastAccessTime:     	UNKNOWN             	 
+Retention:          	0                   	 
+Location:           	hdfs://localhost:9000/user/hive/warehouse/banking_data.db/client_info	 
+Table Type:         	MANAGED_TABLE       	 
+Table Parameters:	 	 
+	bucketing_version   	2                   
+	comment             	One row per client contacted in the campaign
+	numFiles            	1                   
+	numRows             	0                   
+	rawDataSize         	0                   
+	skip.header.line.count	1                   
+	totalSize           	375542              
+	transient_lastDdlTime	1795760921          
+	 	 
+# Storage Information	 	 
+SerDe Library:      	org.apache.hadoop.hive.serde2.lazy.LazySimpleSerDe	 
+InputFormat:        	org.apache.hadoop.mapred.TextInputFormat	 
+OutputFormat:       	org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat	 
+Compressed:         	No                  	 
+Num Buckets:        	-1                  	 
+Bucket Columns:     	[]                  	 
+Sort Columns:       	[]                  	 
+Storage Desc Params:	 	 
+	field.delim         	,                   
+	serialization.format	,                   

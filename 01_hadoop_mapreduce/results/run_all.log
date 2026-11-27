@@ -1,0 +1,110 @@
+==================================================================
+>>> Submitting job1_avg_balance_by_job to YARN
+    Running job: job_1795758655717_0007
+    map 0% reduce 0%
+    map 100% reduce 0%
+    map 100% reduce 100%
+    Job job_1795758655717_0007 completed successfully
+    Map input records=4522
+    Map output records=4521
+    Reduce input groups=12
+    Reduce output records=12
+    IO_ERROR=0
+>>> Output: hdfs dfs -cat /data/bank/mapreduce/job1_avg_balance_by_job/part-*
+admin.	478	1226.74
+blue-collar	946	1085.16
+entrepreneur	168	1645.12
+housemaid	112	2083.80
+management	969	1766.93
+retired	230	2319.19
+self-employed	183	1392.41
+services	417	1103.96
+student	84	1543.82
+technician	768	1331.00
+unemployed	128	1089.42
+unknown	38	1501.71
+==================================================================
+>>> Submitting job2_housing_by_education to YARN
+    Running job: job_1795758655717_0008
+    map 0% reduce 0%
+    map 50% reduce 0%
+    map 100% reduce 0%
+    map 100% reduce 100%
+    Job job_1795758655717_0008 completed successfully
+    Map input records=4522
+    Map output records=4521
+    Reduce input groups=8
+    Reduce output records=8
+    IO_ERROR=0
+>>> Output: hdfs dfs -cat /data/bank/mapreduce/job2_housing_by_education/part-*
+primary	no	295
+primary	yes	383
+secondary	no	876
+secondary	yes	1430
+tertiary	no	687
+tertiary	yes	663
+unknown	no	104
+unknown	yes	83
+==================================================================
+>>> Submitting job3_contacts_by_month to YARN
+    Running job: job_1795758655717_0009
+    map 0% reduce 0%
+    map 50% reduce 0%
+    map 100% reduce 0%
+    map 100% reduce 100%
+    Job job_1795758655717_0009 completed successfully
+    Map input records=4522
+    Map output records=4521
+    Reduce input groups=12
+    Reduce output records=12
+    IO_ERROR=0
+>>> Output: hdfs dfs -cat /data/bank/mapreduce/job3_contacts_by_month/part-*
+jan	148	16	132	10.81
+feb	222	38	184	17.12
+mar	49	21	28	42.86
+apr	293	56	237	19.11
+may	1398	93	1305	6.65
+jun	531	55	476	10.36
+jul	706	61	645	8.64
+aug	633	79	554	12.48
+sep	52	17	35	32.69
+oct	80	37	43	46.25
+nov	389	39	350	10.03
+dec	20	9	11	45.00
+==================================================================
+>>> Submitting job4_duration_by_poutcome to YARN
+    Running job: job_1795758655717_0010
+    map 0% reduce 0%
+    map 100% reduce 0%
+    map 100% reduce 100%
+    Job job_1795758655717_0010 completed successfully
+    Map input records=4522
+    Map output records=4521
+    Reduce input groups=4
+    Reduce output records=4
+    IO_ERROR=0
+>>> Output: hdfs dfs -cat /data/bank/mapreduce/job4_duration_by_poutcome/part-*
+failure	490	254.4	5	1579
+other	197	273.8	8	1516
+success	129	338.6	13	1370
+unknown	3705	262.1	4	3025
+==================================================================
+>>> Submitting job5_age_vs_balance to YARN
+    Running job: job_1795758655717_0011
+    map 0% reduce 0%
+    map 100% reduce 0%
+    map 100% reduce 100%
+    Job job_1795758655717_0011 completed successfully
+    Map input records=4522
+    Map output records=4521
+    Reduce input groups=5
+    Reduce output records=5
+    IO_ERROR=0
+>>> Output: hdfs dfs -cat /data/bank/mapreduce/job5_age_vs_balance/part-*
+18-29	482	1058	353	-1202	22171	9.5
+30-39	1808	1298	428	-1053	27359	7.7
+40-49	1203	1475	474	-1746	42045	9.6
+50-59	854	1547	456	-3313	27069	7.4
+60+	174	2754	847	-396	71188	1.1
+==================================================================
+Saved results to 01_hadoop_mapreduce/results/

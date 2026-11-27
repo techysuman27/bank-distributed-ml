@@ -1,0 +1,13 @@
+{
+ "sent": 4521,
+ "late_10s": 94,
+ "late_40s": 86,
+ "counted_without_watermark": 4521,
+ "counted_with_watermark": 4450,
+ "records_dropped": 71,
+ "late10_accepted": 94,
+ "late40_accepted": 15,
+ "spark_metric_numRowsDroppedByWatermark": 14,
+ "state_windows_end_with": 3,
+ "state_windows_end_without": 12
+}

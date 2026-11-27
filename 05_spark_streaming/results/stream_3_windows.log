@@ -1,0 +1,526 @@
+your 131072x1 screen size is bogus. expect trouble
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/27 07:40:27 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+READY: streaming queries started, waiting for data…
+
+===== 1-minute windows | batch 0 | 1 windows so far | 8 transactions =====
+===== 10-second windows | batch 0 | 1 windows so far | 8 transactions =====
+
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00             8       1432.0         50.0          0window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00             8       1432.0         50.0          0
+
+
+===== 10-second windows | batch 1 | 2 windows so far | 361 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           146        989.0         11.0          2
+    07:41:00   07:41:10           215       1340.0         17.2          0
+
+===== 1-minute windows | batch 1 | 2 windows so far | 361 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           146        989.0         11.0          2
+    07:41:00   07:42:00           215       1340.0         17.2          0
+
+===== 10-second windows | batch 2 | 3 windows so far | 395 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           146        989.0         11.0          2
+    07:41:00   07:41:10           218       1329.0         17.0          3
+    07:41:10   07:41:20            31       1820.0         41.9          0
+
+===== 1-minute windows | batch 2 | 2 windows so far | 395 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           146        989.0         11.0          2
+    07:41:00   07:42:00           249       1390.0         20.1          3
+
+===== 1-minute windows | batch 3 | 2 windows so far | 411 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           146        989.0         11.0          2
+    07:41:00   07:42:00           265       1468.0         21.1          3
+
+===== 10-second windows | batch 3 | 3 windows so far | 411 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           146        989.0         11.0          2
+    07:41:00   07:41:10           218       1329.0         17.0          3
+    07:41:10   07:41:20            47       2114.0         40.4          0
+
+===== 10-second windows | batch 4 | 4 windows so far | 509 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           146        989.0         11.0          2
+    07:41:00   07:41:10           218       1329.0         17.0          3
+    07:41:10   07:41:20            47       2114.0         40.4          0
+    07:41:20   07:41:30            98       1883.0         17.3          0
+
+===== 1-minute windows | batch 4 | 2 windows so far | 509 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           146        989.0         11.0          2
+    07:41:00   07:42:00           363       1580.0         20.1          3
+
+===== 1-minute windows | batch 5 | 2 windows so far | 691 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           146        989.0         11.0          2
+    07:41:00   07:42:00           545       1573.0         20.2          3
+
+===== 10-second windows | batch 5 | 4 windows so far | 691 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           146        989.0         11.0          2
+    07:41:00   07:41:10           218       1329.0         17.0          3
+    07:41:10   07:41:20            47       2114.0         40.4          0
+    07:41:20   07:41:30           280       1672.0         19.3          0
+
+===== 1-minute windows | batch 6 | 2 windows so far | 1513 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           146        989.0         11.0          2
+    07:41:00   07:42:00          1367       1224.0         12.2          5
+
+===== 10-second windows | batch 6 | 5 windows so far | 1513 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           146        989.0         11.0          2
+    07:41:00   07:41:10           218       1329.0         17.0          3
+    07:41:10   07:41:20            47       2114.0         40.4          0
+    07:41:20   07:41:30           282       1663.0         19.1          2
+    07:41:30   07:41:40           820        995.0          7.0          0
+
+===== 1-minute windows | batch 7 | 2 windows so far | 2028 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          1880       1244.0         10.7         10
+
+===== 10-second windows | batch 7 | 5 windows so far | 2028 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           148        976.0         10.8          4
+    07:41:00   07:41:10           218       1329.0         17.0          3
+    07:41:10   07:41:20            47       2114.0         40.4          0
+    07:41:20   07:41:30           287       1655.0         19.2          7
+    07:41:30   07:41:40          1328       1110.0          6.8          0
+
+===== 10-second windows | batch 8 | 6 windows so far | 2383 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           148        976.0         10.8          4
+    07:41:00   07:41:10           222       1319.0         17.1          7
+    07:41:10   07:41:20            47       2114.0         40.4          0
+    07:41:20   07:41:30           287       1655.0         19.2          7
+    07:41:30   07:41:40          1348       1108.0          6.7         20
+    07:41:40   07:41:50           331       1810.0         12.1          0
+
+===== 1-minute windows | batch 8 | 2 windows so far | 2383 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          2235       1324.0         10.8         34
+
+===== 10-second windows | batch 9 | 6 windows so far | 2591 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           148        976.0         10.8          4
+    07:41:00   07:41:10           222       1319.0         17.1          7
+    07:41:10   07:41:20            47       2114.0         40.4          0
+    07:41:20   07:41:30           287       1655.0         19.2          7
+    07:41:30   07:41:40          1366       1111.0          6.7         38
+    07:41:40   07:41:50           521       1893.0         10.4          0
+===== 1-minute windows | batch 9 | 2 windows so far | 2591 transactions =====
+
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          2443       1380.0         10.6         52
+
+===== 1-minute windows | batch 10 | 2 windows so far | 2885 transactions =====
+===== 10-second windows | batch 10 | 7 windows so far | 2885 transactions =====
+
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          2737       1315.0         10.4         56window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           148        976.0         10.8          4
+    07:41:00   07:41:10           222       1319.0         17.1          7
+    07:41:10   07:41:20            48       2091.0         41.7          1
+    07:41:20   07:41:30           287       1655.0         19.2          7
+    07:41:30   07:41:40          1366       1111.0          6.7         38
+    07:41:40   07:41:50           524       1883.0         10.3          3
+    07:41:50   07:42:00           290        785.0          9.0          0
+
+
+===== 1-minute windows | batch 11 | 2 windows so far | 3278 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3130       1252.0         10.2         58
+
+===== 10-second windows | batch 11 | 7 windows so far | 3278 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           148        976.0         10.8          4
+    07:41:00   07:41:10           222       1319.0         17.1          7
+    07:41:10   07:41:20            49       2050.0         42.9          2
+    07:41:20   07:41:30           287       1655.0         19.2          7
+    07:41:30   07:41:40          1366       1111.0          6.7         38
+    07:41:40   07:41:50           525       1881.0         10.3          4
+    07:41:50   07:42:00           681        802.0          8.7          0
+
+===== 1-minute windows | batch 12 | 3 windows so far | 3582 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3135       1251.0         10.2         63
+    07:42:00   07:43:00           299       1923.0         16.1          0
+
+===== 10-second windows | batch 12 | 8 windows so far | 3582 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           148        976.0         10.8          4
+    07:41:00   07:41:10           222       1319.0         17.1          7
+    07:41:10   07:41:20            49       2050.0         42.9          2
+    07:41:20   07:41:30           288       1652.0         19.4          8
+    07:41:30   07:41:40          1366       1111.0          6.7         38
+    07:41:40   07:41:50           525       1881.0         10.3          4
+    07:41:50   07:42:00           685        798.0          8.6          4
+    07:42:00   07:42:10           299       1923.0         16.1          0
+
+===== 1-minute windows | batch 13 | 3 windows so far | 3908 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3150       1249.0         10.2         78
+    07:42:00   07:43:00           610       1474.0         12.8          0
+
+===== 10-second windows | batch 13 | 8 windows so far | 3908 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:50   07:41:00           148        976.0         10.8          4
+    07:41:00   07:41:10           222       1319.0         17.1          7
+    07:41:10   07:41:20            49       2050.0         42.9          2
+    07:41:20   07:41:30           293       1658.0         19.1         13
+    07:41:30   07:41:40          1366       1111.0          6.7         38
+    07:41:40   07:41:50           525       1881.0         10.3          4
+    07:41:50   07:42:00           695        789.0          8.6         14
+    07:42:00   07:42:10           610       1474.0         12.8          0
+
+===== 1-minute windows | batch 14 | 3 windows so far | 3974 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3171       1245.0         10.2         99
+    07:42:00   07:43:00           655       1501.0         13.9         10
+
+===== 10-second windows | batch 14 | 9 windows so far | 3974 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:00   07:41:10           222       1319.0         17.1          7
+    07:41:10   07:41:20            49       2050.0         42.9          2
+    07:41:20   07:41:30           293       1658.0         19.1         13
+    07:41:30   07:41:40          1387       1106.0          6.7         59
+    07:41:40   07:41:50           525       1881.0         10.3          4
+    07:41:50   07:42:00           695        789.0          8.6         14
+    07:42:00   07:42:10           620       1468.0         12.6         10
+    07:42:10   07:42:20            35       2069.0         37.1          0
+
+===== 1-minute windows | batch 15 | 3 windows so far | 4007 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3182       1244.0         10.1        110
+    07:42:00   07:43:00           677       1478.0         14.2         15
+
+===== 10-second windows | batch 15 | 9 windows so far | 4007 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:00   07:41:10           222       1319.0         17.1          7
+    07:41:10   07:41:20            49       2050.0         42.9          2
+    07:41:20   07:41:30           293       1658.0         19.1         13
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           525       1881.0         10.3          4
+    07:41:50   07:42:00           695        789.0          8.6         14
+    07:42:00   07:42:10           625       1469.0         12.6         15
+    07:42:10   07:42:20            52       1589.0         32.7          0
+
+===== 1-minute windows | batch 16 | 3 windows so far | 4043 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3187       1245.0         10.1        115
+    07:42:00   07:43:00           708       1604.0         14.4         15
+
+===== 10-second windows | batch 16 | 10 windows so far | 4043 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:10   07:41:20            49       2050.0         42.9          2
+    07:41:20   07:41:30           293       1658.0         19.1         13
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           530       1880.0         10.4          9
+    07:41:50   07:42:00           695        789.0          8.6         14
+    07:42:00   07:42:10           625       1469.0         12.6         15
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            31       4351.0         19.4          0
+
+===== 1-minute windows | batch 17 | 3 windows so far | 4088 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3188       1246.0         10.1        116
+    07:42:00   07:43:00           752       1613.0         17.3         15
+
+===== 10-second windows | batch 17 | 10 windows so far | 4088 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:10   07:41:20            49       2050.0         42.9          2
+    07:41:20   07:41:30           293       1658.0         19.1         13
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           695        789.0          8.6         14
+    07:42:00   07:42:10           625       1469.0         12.6         15
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            75       2829.0         45.3          0
+
+===== 10-second windows | batch 18 | 11 windows so far | 4121 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:20   07:41:30           293       1658.0         19.1         13
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           699        789.0          8.6         18
+    07:42:00   07:42:10           625       1469.0         12.6         15
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            76       2816.0         44.7          1
+    07:42:30   07:42:40            28       1796.0         57.1          0
+
+===== 1-minute windows | batch 18 | 3 windows so far | 4121 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3192       1245.0         10.1        120
+    07:42:00   07:43:00           781       1619.0         18.7         16
+
+===== 1-minute windows | batch 19 | 3 windows so far | 4470 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1123       1932.0         15.0         17
+
+===== 10-second windows | batch 19 | 11 windows so far | 4470 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:20   07:41:30           293       1658.0         19.1         13
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           625       1469.0         12.6         15
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            77       2811.0         45.5          2
+    07:42:30   07:42:40           369       2582.0         10.0          0
+
+===== 1-minute windows | batch 20 | 3 windows so far | 4483 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1136       1938.0         15.3         20
+
+===== 10-second windows | batch 20 | 12 windows so far | 4483 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           626       1467.0         12.6         16
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            77       2811.0         45.5          2
+    07:42:30   07:42:40           371       2580.0         10.2          2
+    07:42:40   07:42:50            10       2634.0         50.0          0
+
+===== 1-minute windows | batch 21 | 3 windows so far | 4506 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1159       1954.0         15.4         34
+
+===== 10-second windows | batch 21 | 12 windows so far | 4506 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           633       1455.0         12.5         23
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            77       2811.0         45.5          2
+    07:42:30   07:42:40           378       2578.0         10.1          9
+    07:42:40   07:42:50            19       3684.0         47.4          0
+
+===== 1-minute windows | batch 22 | 3 windows so far | 4506 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1159       1954.0         15.4         34
+
+===== 10-second windows | batch 22 | 12 windows so far | 4506 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           633       1455.0         12.5         23
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            77       2811.0         45.5          2
+    07:42:30   07:42:40           378       2578.0         10.1          9
+    07:42:40   07:42:50            19       3684.0         47.4          0
+
+===== 1-minute windows | batch 23 | 3 windows so far | 4506 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1159       1954.0         15.4         34
+
+===== 10-second windows | batch 23 | 12 windows so far | 4506 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           633       1455.0         12.5         23
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            77       2811.0         45.5          2
+    07:42:30   07:42:40           378       2578.0         10.1          9
+    07:42:40   07:42:50            19       3684.0         47.4          0
+
+===== 1-minute windows | batch 24 | 3 windows so far | 4507 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1160       1952.0         15.3         35
+
+===== 10-second windows | batch 24 | 12 windows so far | 4507 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           633       1455.0         12.5         23
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            78       2776.0         44.9          3
+    07:42:30   07:42:40           378       2578.0         10.1          9
+    07:42:40   07:42:50            19       3684.0         47.4          0
+
+===== 1-minute windows | batch 25 | 3 windows so far | 4509 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1162       1951.0         15.5         37
+
+===== 10-second windows | batch 25 | 12 windows so far | 4509 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           633       1455.0         12.5         23
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            80       2739.0         46.3          5
+    07:42:30   07:42:40           378       2578.0         10.1          9
+    07:42:40   07:42:50            19       3684.0         47.4          0
+
+===== 1-minute windows | batch 26 | 3 windows so far | 4509 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1162       1951.0         15.5         37
+
+===== 10-second windows | batch 26 | 12 windows so far | 4509 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           633       1455.0         12.5         23
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            80       2739.0         46.3          5
+    07:42:30   07:42:40           378       2578.0         10.1          9
+    07:42:40   07:42:50            19       3684.0         47.4          0
+
+===== 1-minute windows | batch 27 | 3 windows so far | 4520 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1173       1965.0         15.4         48
+
+===== 10-second windows | batch 27 | 12 windows so far | 4520 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           633       1455.0         12.5         23
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            80       2739.0         46.3          5
+    07:42:30   07:42:40           389       2603.0         10.0         20
+    07:42:40   07:42:50            19       3684.0         47.4          0
+
+===== 1-minute windows | batch 28 | 3 windows so far | 4521 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1174       1965.0         15.4         49
+
+===== 10-second windows | batch 28 | 12 windows so far | 4521 transactions =====
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:41:30   07:41:40          1398       1104.0          6.7         70
+    07:41:40   07:41:50           531       1885.0         10.4         10
+    07:41:50   07:42:00           706        789.0          8.6         25
+    07:42:00   07:42:10           633       1455.0         12.5         23
+    07:42:10   07:42:20            52       1589.0         32.7          0
+    07:42:20   07:42:30            80       2739.0         46.3          5
+    07:42:30   07:42:40           389       2603.0         10.0         20
+    07:42:40   07:42:50            20       3567.0         45.0          1
+
+--- Micro-batch metrics for query 'windows_10_second' ---
+batch   rows  total ms  addBatch  getBatch latestOffset walCommit
+    0      8     11078      9182       173          118        79
+    1    353      2354      2007        22           79        64
+    2     34      1443      1133        29           58        53
+    3     16      1449      1191        19           55        64
+    4     98      1325      1084        17           47        42
+    5    182      1119       936        16           47        45
+    6    822      1264       987        39           46        55
+    7    515      1170       972        15           45        36
+    8    355      1059       850         9           51        42
+    9    208      1060       852        11           62        36
+   10    294      1918      1496        27           76       102
+   11    393      1293      1045        13           50        48
+   12    304      1183       909        10           75        68
+   13    326       959       762        11           43        39
+   14     66      1129       897        15           50        56
+   15     33      1059       801        20           56        44
+   16     36      1174       984        10           41        36
+   17     45      1026       845         9           45        38
+   18     33       941       731         7           41        37
+   19    349      1397      1155         9           69        42
+   20     13       908       751         9           45        35
+   21     23       950       786         8           44        34
+   24      1      1000       811         9           61        54
+   25      2       952       733        10           52        50
+   27     11      1005       795        11           65        53
+   28      1       909       743         8           46        34
+
+--- Micro-batch metrics for query 'windows_1_minute' ---
+batch   rows  total ms  addBatch  getBatch latestOffset walCommit
+    0      8     11078      9179       182          118        87
+    1    353      2369      2048        19           78        69
+    2     34      1470      1174        18           65        56
+    3     16      1411      1137        18           61        68
+    4     98      1340      1098        20           46        55
+    5    182      1089       893        16           46        37
+    6    822      1243       967        26           46        49
+    7    515      1142       937        12           50        39
+    8    355      1071       877        17           51        41
+    9    208      1068       853         9           62        37
+   10    294      1923      1511        22          107        94
+   11    393      1259      1028        15           50        42
+   12    304      1172       939        15           63        53
+   13    326       944       739         9           40        38
+   14     66      1111       882        13           50        54
+   15     33      1025       734        16           54        53
+   16     36      1151       962         9           42        40
+   17     45      1014       834         9           45        35
+   18     33       975       791         9           41        33
+   19    349      1383      1093         8           71        41
+   20     13       898       730         9           45        37
+   21     23       935       767         9           44        38
+   24      1       984       796         8           56        55
+   25      2       896       632         9           48        53
+   27     11      1002       778        11           62        42
+   28      1       894       715         7           46        41
+
+=== TREND ANALYSIS: 10-second windows (each = one simulated month) ===
+window_start sim_month  transactions  avg_balance  success_pct  late_rows
+    07:40:50       jan           148        976.0         10.8          4
+    07:41:00       feb           222       1319.0         17.1          7
+    07:41:10       mar            49       2050.0         42.9          2
+    07:41:20       apr           293       1658.0         19.1         13
+    07:41:30       may          1398       1104.0          6.7         70
+    07:41:40       jun           531       1885.0         10.4         10
+    07:41:50       jul           706        789.0          8.6         25
+    07:42:00       aug           633       1455.0         12.5         23
+    07:42:10       sep            52       1589.0         32.7          0
+    07:42:20       oct            80       2739.0         46.3          5
+    07:42:30       nov           389       2603.0         10.0         20
+    07:42:40       dec            20       3567.0         45.0          1
+
+=== 1-minute windows ===
+window_start window_end  transactions  avg_balance  success_pct  late_rows
+    07:40:00   07:41:00           148        976.0         10.8          4
+    07:41:00   07:42:00          3199       1244.0         10.1        127
+    07:42:00   07:43:00          1174       1965.0         15.4         49
+
+Busiest window : 07:41:30 (may) with 1398 transactions, success 6.7%
+Best conversion: 07:42:20 (oct) at 46.3% on only 80 transactions
+Late rows that still landed in their correct (earlier) window: 180
+Chart saved: docs/images/stream_windows_10s.png

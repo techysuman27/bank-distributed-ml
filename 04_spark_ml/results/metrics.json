@@ -1,0 +1,66 @@
+{
+  "chosen_model": "Random Forest",
+  "best_params": {
+    "numTrees": 200,
+    "maxDepth": 5,
+    "minInstancesPerNode": 5
+  },
+  "test_metrics_tuned": {
+    "auc_roc": 0.7565,
+    "auc_pr": 0.3562,
+    "accuracy": 0.7481,
+    "precision": 0.2569,
+    "recall": 0.619,
+    "f1": 0.3631,
+    "tp": 65,
+    "fp": 188,
+    "fn": 40,
+    "tn": 612
+  },
+  "model_comparison": {
+    "Logistic Regression": {
+      "auc_roc": 0.7424,
+      "auc_pr": 0.3476,
+      "precision": 0.2194,
+      "recall": 0.581,
+      "f1": 0.3185,
+      "accuracy": 0.7116
+    },
+    "Decision Tree": {
+      "auc_roc": 0.6761,
+      "auc_pr": 0.3015,
+      "precision": 0.1633,
+      "recall": 0.619,
+      "f1": 0.2584,
+      "accuracy": 0.5878
+    },
+    "Random Forest": {
+      "auc_roc": 0.7622,
+      "auc_pr": 0.3685,
+      "precision": 0.2977,
+      "recall": 0.6095,
+      "f1": 0.4,
+      "accuracy": 0.7878
+    },
+    "Gradient-Boosted Trees": {
+      "auc_roc": 0.7241,
+      "auc_pr": 0.3422,
+      "precision": 0.2554,
+      "recall": 0.5619,
+      "f1": 0.3512,
+      "accuracy": 0.7591
+    }
+  },
+  "leakage_with_duration": {
+    "auc_roc": 0.8893,
+    "auc_pr": 0.5298,
+    "precision": 0.3554,
+    "recall": 0.819
+  },
+  "gains": {
+    "top_10pct": 36.2,
+    "top_20pct": 55.2,
+    "top_30pct": 63.8,
+    "top_50pct": 81.0
+  }
+}

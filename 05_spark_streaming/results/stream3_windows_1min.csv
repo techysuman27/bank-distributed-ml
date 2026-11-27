@@ -1,0 +1,4 @@
+window_start,window_end,transactions,avg_balance,success_pct,late_rows
+07:40:00,07:41:00,148,976.0,10.8,4
+07:41:00,07:42:00,3199,1244.0,10.1,127
+07:42:00,07:43:00,1174,1965.0,15.4,49
